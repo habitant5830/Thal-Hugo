@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>
+       openSUSE: A Practical Guide | Thal 
+    </title>
+
+     
+    <meta
+      name="description"
+      content="openSUSE is a Linux distribution family with two main editions: Leap (fixed release, tracks SUSE Linux Enterprise) and Tumbleweed (rolling release, gated by …"
+    />
+     
+
+    <link rel="canonical" href="http://localhost:1313/posts/opensuse/" />
+
+    <meta property="og:site_name" content="Thal" />
+    <meta property="og:title" content="openSUSE: A Practical Guide" />
+    <meta property="og:url" content="http://localhost:1313/posts/opensuse/" />
+    <meta
+      property="og:type"
+      content="article"
+    />
+
+     
+    <meta
+      property="og:description"
+      content="openSUSE is a Linux distribution family with two main editions: Leap (fixed release, tracks SUSE Linux Enterprise) and Tumbleweed (rolling release, gated by …"
+    />
+     
+    <meta
+      property="article:published_time"
+      content="2026-12-02T00:00:00Z"
+    />
+      
+    <link
+      rel="stylesheet"
+      href="/css/main.min.6014de5d52342a0b1e4041ec5efa55430ad3c47dd6ee76dd0d389cd54475e4ab.css"
+      integrity="sha256-YBTeXVI0KgseQEHsXvpVQwrTxH3W7nbdDTic1UR15Ks="
+      crossorigin="anonymous"
+    />
+    
+
+    <link rel="icon" type="image/png" href="/images/favicon.png" />
+
+     
+
+    <script
+      src="/js/theme.min.6b4cf5beff7483f465751c5f35bf6ec1ae17da3d77d633974d6f8cf43318818e.js"
+      integrity="sha256-a0z1vv90g/RldRxfNb9uwa4X2j131jOXTW&#43;M9DMYgY4="
+      crossorigin="anonymous"
+      defer
+    ></script>
+  </head>
+
+  <body>
+    <header class="site-header">
+  <a class="site-title" href="/">
+    Thal
+  </a>
+
+  <nav class="site-nav" aria-label="Main navigation">
+    
+    <a href="/">Home</a>
+    
+    <a href="/posts/">Posts</a>
+    
+    <a href="/profile/">Profile</a>
+    
+    <a href="/contact/">Contact</a>
+    
+  </nav>
+
+  <div class="theme-controls">
+    <button
+      id="theme-toggle"
+      type="button"
+      aria-label="Switch to dark mode"
+      title="Toggle colour mode"
+    >
+      ☼
+    </button>
+
+    <select id="theme-palette" aria-label="Choose colour palette"></select>
+  </div>
+</header>
+
+
+    <main>
+<article>
+  <h1>openSUSE: A Practical Guide</h1>
+
+    
+
+  <time class="post-date" datetime="2026-12-02">
+    December 2, 2026
+  </time>
+  
+
+  <div><p>openSUSE is a Linux distribution family with two main editions: <strong>Leap</strong> (fixed release, tracks SUSE Linux Enterprise) and <strong>Tumbleweed</strong> (rolling release, gated by openQA automated testing). Both use RPM packages, the <code>zypper</code> package manager, and Btrfs with Snapper snapshots by default.</p>
+<table>
+<thead>
+<tr>
+<th>Trait</th>
+<th>Leap 16</th>
+<th>Tumbleweed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Release model</td>
+<td>Fixed, annual minor releases</td>
+<td>Rolling snapshots</td>
+</tr>
+<tr>
+<td>Kernel</td>
+<td>6.12 LTS</td>
+<td>7.2 (current)</td>
+</tr>
+<tr>
+<td>Update command</td>
+<td><code>zypper update</code></td>
+<td><code>zypper dup</code></td>
+</tr>
+<tr>
+<td>Support window</td>
+<td>24 months per minor release</td>
+<td>Continuous while updating</td>
+</tr>
+<tr>
+<td>CPU baseline</td>
+<td>x86-64-v2 (SSE4.2 required)</td>
+<td>x86-64-v1 (wider compatibility)</td>
+</tr>
+<tr>
+<td>Stability gate</td>
+<td>SLE QA + openQA</td>
+<td>openQA (staging projects)</td>
+</tr>
+<tr>
+<td>Best for</td>
+<td>Servers, predictable workstations</td>
+<td>Desktops, new hardware, developers</td>
+</tr>
+</tbody>
+</table>
+<h2 id="installation">Installation</h2>
+<p>Two installer options exist:</p>
+<ul>
+<li><strong>YaST (legacy)</strong> — the traditional text/Qt installer. Still available on standard live ISOs. Being phased out.</li>
+<li><strong>Agama</strong> — the new web-based installer (latest: v25). Runs in a local browser. Supports storage, network, bootloader selection (GRUB2, systemd-boot, GRUB2-BLS), LVM, NTP, and unattended JSON-based profiles. Use the Agama live ISO to access it.</li>
+</ul>
+<p>Netinstall requires a 4 GB USB and an internet connection. Expect 30–90 minutes depending on mirror speed and connection.</p>
+<h2 id="post-install-tools">Post-Install Tools</h2>
+<p>Three tools replace the old YaST monolith:</p>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Role</th>
+<th>Access</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Myrlyn</strong></td>
+<td>Graphical package manager (install, remove, update, repo management)</td>
+<td>Desktop app (Qt6)</td>
+</tr>
+<tr>
+<td><strong>Agama</strong></td>
+<td>System installer (replaces YaST installer)</td>
+<td>Web UI on local machine</td>
+</tr>
+<tr>
+<td><strong>Cockpit</strong></td>
+<td>System administration (services, storage, users, logs, network)</td>
+<td>Web UI at <code>localhost:9090</code></td>
+</tr>
+</tbody>
+</table>
+<p><code>zypper</code> remains the CLI package manager. Myrlyn uses the same <code>libzypp</code> backend, so anything done in Myrlyn is equivalent to a zypper command.</p>
+<h2 id="gpu-drivers">GPU Drivers</h2>
+<h3 id="amd">AMD</h3>
+<p>The <code>amdgpu</code> kernel driver and Mesa userspace drivers (<code>radeon</code> for legacy, <code>radeonsi</code> + <code>RADV</code> for modern) are in the official repos. Nothing extra to install on a fresh system — they load automatically.</p>
+<p>sudo zypper install Mesa Mesa-dri Mesa-vulkan-drivers</p>
+<p>For 32-bit compatibility (Steam):</p>
+<p>sudo zypper install lib32-Mesa-dri lib32-Mesa-vulkan-drivers</p>
+<h3 id="intel">Intel</h3>
+<p>The <code>i915</code> / <code>xe</code> kernel drivers and Mesa (<code>iris</code> / <code>anv</code>) are in the official repos. Load automatically.</p>
+<p>sudo zypper install Mesa Mesa-dri Mesa-vulkan-drivers intel-media-driver</p>
+<p><code>intel-media-driver</code> provides VAAPI hardware video decode/encode.</p>
+<h3 id="nvidia">NVIDIA</h3>
+<p>Requires the NVIDIA repo. The open driver (G06/G07) is the default recommendation for Turing (RTX 20) and newer.</p>
+<p>sudo zypper install openSUSE-repos-Tumbleweed-NVIDIA
+sudo zypper install-new-recommends</p>
+<p>For Leap:</p>
+<p>sudo zypper install openSUSE-repos-Leap-NVIDIA
+sudo zypper install-new-recommends</p>
+<p>On Tumbleweed, lock the driver to prevent conflicts during kernel updates:</p>
+<p>sudo zypper addlock nvidia-open-driver-G06-signed-kmp-meta</p>
+<h2 id="debloating">Debloating</h2>
+<p>A default KDE install ships with pre-installed applications via <strong>patterns</strong>. To remove them cleanly:</p>
+<h3 id="remove-individual-apps">Remove individual apps</h3>
+<p># Dry run first to see what will be removed
+sudo zypper rm &ndash;dry-run &ndash;clean-deps <!-- raw HTML omitted --></p>
+<h1 id="actual-removal">Actual removal</h1>
+<p>sudo zypper rm &ndash;clean-deps <!-- raw HTML omitted --></p>
+<h3 id="remove-an-entire-pattern-eg-games">Remove an entire pattern (e.g. games)</h3>
+<p>sudo zypper rm &ndash;dry-run &ndash;clean-deps -t pattern kde_games
+sudo zypper rm &ndash;clean-deps -t pattern kde_games</p>
+<h3 id="prevent-re-installation-on-update">Prevent re-installation on update</h3>
+<p>Tumbleweed&rsquo;s <code>zypper dup</code> can re-add removed packages if they are part of a pattern. Lock them:</p>
+<p>sudo zypper addlock <!-- raw HTML omitted -->
+sudo zypper addlock -t pattern kde_games</p>
+<p>View all locks:</p>
+<p>zypper al</p>
+<h3 id="remove-flatpak">Remove Flatpak</h3>
+<p>sudo zypper rm &ndash;clean-deps flatpak
+sudo zypper addlock flatpak</p>
+<h3 id="remove-orphaned-packages">Remove orphaned packages</h3>
+<p>zypper packages &ndash;unneeded</p>
+<h1 id="review-the-list-then">Review the list, then:</h1>
+<p>sudo zypper rm &ndash;clean-deps <!-- raw HTML omitted --> <!-- raw HTML omitted --> &hellip;</p>
+<h3 id="remove-yast-optional">Remove YaST (optional)</h3>
+<p>sudo zypper rm &ndash;clean-deps yast2 yast2-*
+sudo zypper addlock yast2</p>
+<p>YaST is no longer actively developed. Myrlyn, Agama, and Cockpit cover its former functions. Removing it is safe but not required.</p>
+<h2 id="updates">Updates</h2>
+<h3 id="tumbleweed">Tumbleweed</h3>
+<p>sudo zypper dup</p>
+<p>Updates the entire distribution as a single transaction. Packages may be added, removed, or replaced. Snapper creates a pre-update snapshot automatically (if enabled).</p>
+<h3 id="leap">Leap</h3>
+<p>sudo zypper update</p>
+<p>Installs available patches within the current release. Major version upgrades (16.0 → 16.1) use <code>zypper patch</code> or the migration tool.</p>
+<h3 id="rollback-tumbleweed-with-snapper">Rollback (Tumbleweed with Snapper)</h3>
+<p>sudo snapper list
+sudo snapper rollback -1</p>
+<p>Reboots into the previous snapshot. Use if a <code>zypper dup</code> breaks something.</p>
+<h2 id="advantages">Advantages</h2>
+<ul>
+<li><strong>openQA</strong> — automated testing gates every Tumbleweed snapshot. No other rolling distro has an equivalent.</li>
+<li><strong>Snapper</strong> — Btrfs snapshots with one-command rollback. Available on both editions.</li>
+<li><strong>Enterprise lineage</strong> — Leap shares source and binaries with SLES. Tumbleweed is the upstream for both.</li>
+<li><strong>Hardware support</strong> — Tumbleweed&rsquo;s x86-64-v1 baseline runs on older CPUs that Leap 16 (x86-64-v2) cannot.</li>
+<li><strong>Desktop quality</strong> — KDE Plasma, GNOME, and XFCE are all maintained in official repos with current versions.</li>
+<li><strong>SELinux</strong> — available on both editions (default on new Leap 16 installs).</li>
+</ul>
+<h2 id="disadvantages">Disadvantages</h2>
+<ul>
+<li><strong>zypper speed</strong> — noticeably slower than apt, dnf, or pacman for both resolution and download. No official fix in progress.</li>
+<li><strong>NVIDIA + Tumbleweed</strong> — kernel updates can break the proprietary driver if the kmp module lags. Requires locking and occasional manual intervention.</li>
+<li><strong>Leap 16 CPU requirement</strong> — x86-64-v2 means no pre-2010 CPUs. Tumbleweed still supports x86-64-v1.</li>
+<li><strong>Tooling transition</strong> — YaST is being replaced by three separate tools (Myrlyn, Agama, Cockpit). The transition is ongoing; documentation and muscle memory lag behind.</li>
+<li><strong>Smaller community</strong> — fewer tutorials, forum answers, and third-party guides compared to Ubuntu, Fedora, or Arch.</li>
+<li><strong>RAM floor</strong> — Tumbleweed requires ~384 MB minimum vs ~256 MB for Leap. Negligible on modern hardware but relevant for small VMs.</li>
+</ul>
+<h2 id="which-one-to-pick">Which One to Pick</h2>
+<ul>
+<li><strong>Tumbleweed</strong> — if you want current software, new hardware support, and don&rsquo;t mind running <code>zypper dup</code> regularly.</li>
+<li><strong>Leap</strong> — if you want a fixed, predictable base with 24 months of support per release, or you&rsquo;re running a server.</li>
+</ul>
+</div>
+</article>
+</main>
+
+    <footer><p>Created with Hugo.</p>
+<p>Copyright 2026. All rights reserved.</p>
+</footer>
+  </body>
+</html>

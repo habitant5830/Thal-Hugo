@@ -1,6 +1,6 @@
 theme = "thal-inspired"
 
-baseURL = 'https://example.org/'
+baseURL = 'https://thal-bm3.pages.dev/'
 languageCode = 'en-us'
 title = 'Thal'
 

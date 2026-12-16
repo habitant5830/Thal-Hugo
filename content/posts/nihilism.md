@@ -1,0 +1,217 @@
++++
+title = "Nihilism and Modern Society"
+date = 2026-12-10
+categories = ["Philosophy & Psychology"]
+tags = ["PHILOSOPHY"]
++++
+
+Life does not come with an instruction manual. There is no universally agreed purpose, no guaranteed destination, and no explanation for why any individual is brought into existence.
+
+Yet society provides a sequence of expectations: study, work, earn, consume, reproduce, maintain relationships, accumulate possessions, and eventually die.
+
+People are encouraged to follow this sequence as though it were a natural law. Questioning it can make a person appear ungrateful, irresponsible, or disconnected from reality.
+
+But there are questions worth asking.
+
+- What is the purpose of existence?
+- Does life have an inherent meaning?
+- Who decides what makes a life successful?
+- Why should inherited expectations be treated as universal obligations?
+
+These questions lead into a philosophical position known as **nihilism**.
+
+## What Is Nihilism?
+
+Nihilism is not one single doctrine. It describes several philosophical positions that reject or question particular foundations of meaning, value, knowledge, or morality.
+
+This article primarily discusses **existential nihilism**: the position that life has no inherent or objective meaning or purpose. [\[Reference\]](https://iep.utm.edu/nihilism/)
+
+That distinction matters. Existential nihilism does not automatically mean that nothing has practical value, that morality is irrelevant, or that a person must abandon every ambition. It questions whether meaning is built into existence itself.
+
+Consider a board game without a rulebook, scoreboard, or predetermined finish line. Players may invent rules, establish objectives, and decide what constitutes winning. Those rules can matter to the players, but they were not necessarily written into the universe.
+
+Human life presents a similar philosophical question.
+
+The universe does not provide an observable universal script explaining what every person must accomplish. People construct purposes through relationships, work, curiosity, belief, creativity, and other experiences. Whether those purposes are discovered or created remains a philosophical question.
+
+The absence of an inherent purpose does not prove that every human experience is worthless. It means that the existence of an objective purpose cannot simply be assumed.
+
+## Why Nihilism Matters
+
+Nihilism matters because it challenges assumptions that are often treated as unquestionable.
+
+Many expectations are presented as necessities rather than social arrangements. Productivity, financial success, status, family structure, and public recognition can become measures by which people judge themselves and others.
+
+But an expectation being widespread does not make it universal, natural, or objectively necessary.
+
+Nihilism provides a reason to examine those expectations instead of accepting them automatically.
+
+### It questions inherited expectations.
+
+People are frequently told to remain productive, pursue a career, accumulate wealth, maintain a reputation, and leave behind a legacy.
+
+These goals can be meaningful to individuals. The problem begins when they are treated as mandatory conditions for a worthwhile existence.
+
+A person who does not pursue a conventional career is not automatically a failure. Someone who does not want children is not necessarily incomplete. A person who values solitude over social recognition is not inherently broken.
+
+The question is not whether these goals are good or bad. It is why they are treated as universal requirements.
+
+Nihilism challenges the assumption that an externally assigned purpose must be accepted simply because it is socially approved.
+
+### It challenges the illusion of perfect consistency.
+
+Modern culture often promotes continuous improvement: maintain habits, build streaks, optimise time, remain productive, and avoid falling behind.
+
+Such systems can be useful. They can also turn ordinary interruptions into perceived failures.
+
+Missing one day of a habit does not erase previous progress. Losing momentum does not make a person worthless. An unfinished task does not become a moral failure merely because it was not completed on schedule.
+
+This is an interpretation of how social expectations and personal standards can affect behaviour, not a scientific definition of nihilism.
+
+The useful distinction is between a goal and the value assigned to achieving it. A goal can be worth pursuing without becoming the measure of an entire human life.
+
+### It separates personal agency from social approval.
+
+People cannot control every circumstance into which they are born. Family conditions, economic circumstances, physical limitations, political systems, and chance all influence the opportunities available to them.
+
+Recognising this does not remove every form of personal responsibility. It does challenge the idea that every outcome is entirely the product of individual effort.
+
+If life has no predetermined purpose, then social approval cannot establish one either.
+
+A person can choose what to pursue without needing to prove that choice to an entire society.
+
+## The Uncomfortable Reality
+
+The following sections move beyond the definition of nihilism. They examine social institutions and behaviours through a critical lens.
+
+Some statements describe documented conditions. Others are interpretations or arguments. They should not be confused with one another.
+
+### The social expectation of a complete life.
+
+A familiar model of adulthood looks like this:
+
+> **Born → study → work → establish a household → raise children → retire → die.**
+
+This is a recognisable social pattern, not a universal rule. People follow different paths, and many cannot access every stage of it.
+
+The problem is not that education, employment, family, or retirement are inherently meaningless. The problem is treating one sequence as the standard against which every life must be measured.
+
+Economic security, property ownership, professional status, and social acceptance can provide genuine benefits. But they cannot eliminate uncertainty, illness, grief, ageing, or mortality.
+
+People can spend decades building a stable life while remaining unable to control what happens next.
+
+This creates an uncomfortable question: how much of what people pursue is genuinely chosen, and how much is inherited from the expectations surrounding them?
+
+### Education: opportunity and institutional failure.
+
+Education can provide literacy, scientific knowledge, technical skills, critical thinking, and access to opportunities. It has played an important role in expanding individual and social capabilities.
+
+That does not make every education system effective or fair.
+
+Students can encounter bullying, harassment, humiliation, discrimination, outdated curricula, excessive pressure, and unequal access to support. These are serious institutional problems, not unavoidable features of learning.
+
+There is also a persistent gap between formal education and the practical circumstances people encounter after graduation. A qualification does not guarantee employment, financial stability, or a suitable career.
+
+However, claims that most school education is useless or that a fixed percentage of what students learn never applies to real life require evidence. They should not be presented as established facts.
+
+> **An education system should be judged by what it enables people to understand and do, not simply by how many years they spend inside it or how many qualifications it produces.**
+
+Schools and universities should be accountable for the quality of their teaching, the safety of their environments, and the opportunities they provide.
+
+Students should not be blamed for every failure of the institutions responsible for educating them.
+
+### Social media: connection turned into a business model.
+
+Social media platforms provide communication, entertainment, information, and communities that would otherwise be difficult to access.
+
+They are also commercial products. Their business models can depend on advertising, data collection, recommendation systems, and sustained user engagement.
+
+These incentives create a conflict: the user's time and attention become valuable resources to the platform.
+
+Endless feeds, notifications, autoplay, personalised recommendations, and engagement-driven ranking can encourage prolonged use. The resulting experience is not necessarily aligned with the user's priorities.
+
+There is documented evidence of concern. The World Health Organization's 2024 report on adolescents across 44 countries and regions found that 11% showed signs of problematic social media behaviour. [\[WHO report\]](https://www.who.int/europe/news-room/25-09-2024-teens--screens-and-mental-health)
+
+This does not mean every user is addicted, nor does it establish that every form of social media use is harmful.
+
+The distinction matters. A platform can provide genuine social value while also using design choices that encourage excessive engagement.
+
+The criticism should be directed at those incentives and their consequences, rather than at every person who uses the platforms.
+
+A service designed to connect people should not make uninterrupted attention its primary measure of success.
+
+### Religion: belief, institutions, and the exploitation of suffering.
+
+Religion has influenced philosophy, law, culture, art, politics, and personal identity throughout history. For many people, it provides community, moral guidance, comfort, and a framework for understanding existence.
+
+It has also been used by institutions and individuals to accumulate wealth, authority, and political influence.
+
+Those two observations can coexist.
+
+The existence of religious belief does not establish that every religious institution is exploitative. Likewise, the existence of charitable or supportive religious communities does not excuse fraud, coercion, abuse, or financial exploitation committed under religious authority.
+
+One particularly serious issue arises when people experiencing illness, grief, poverty, or psychological distress are promised supernatural solutions in exchange for money or obedience.
+
+If a promised cure does not occur, blaming the person for insufficient faith can shift responsibility away from the person who made the promise. It can also deepen the suffering of someone who was already vulnerable.
+
+Such conduct deserves scrutiny.
+
+There is also a longstanding philosophical question concerning the relationship between an all-powerful, all-knowing, perfectly good God and the existence of suffering. This is commonly known as the **problem of evil**. It is a serious philosophical debate, not a settled empirical demonstration that every religious claim is false. [\[Stanford Encyclopedia of Philosophy\]](https://plato.stanford.edu/entries/evil/)
+
+Criticism of religious institutions should therefore be specific: examine their claims, financial practices, treatment of vulnerable people, and relationship with political authority.
+
+Belief itself should not be used as evidence of dishonesty or intellectual inferiority.
+
+The central question remains: when an institution claims authority over people's lives, what evidence, accountability, and protections should be required of it?
+
+## The Black Sheep
+
+A black sheep is someone who differs from the expectations of a group and is treated as an outsider as a result.
+
+The metaphor can describe people who question established ideas about success, religion, family, work, and the purpose of existence.
+
+Questioning a social convention does not automatically make someone correct. Being rejected by a majority does not prove that an individual has discovered the truth.
+
+But neither does majority agreement establish that an idea is correct.
+
+A position should be evaluated by its reasoning and evidence, not by how many people accept it.
+
+People who question conventional expectations should be able to do so without being dismissed as lazy, defective, or irresponsible. Equally, they should remain willing to question their own conclusions.
+
+> **Scepticism must apply in both directions.**
+
+## What Nihilism Does Not Prove
+
+Nihilism is not a universal explanation for every social problem.
+
+It does not prove that governments, corporations, schools, religious organisations, or families are inherently malicious. It does not establish that all social expectations are harmful. It does not demonstrate that every ambition is meaningless.
+
+Those claims require separate arguments and evidence.
+
+Nor does the absence of an inherent cosmic purpose mean that suffering should be ignored or that other people do not matter.
+
+A person can reject the idea of objective meaning while still recognising pain, injustice, responsibility, and the practical importance of human relationships.
+
+Philosophical meaning and human consequences are different questions.
+
+The absence of a universal answer does not remove the need to examine what happens in the world around us.
+
+## Conclusion
+
+Nihilism begins with an uncomfortable possibility: existence may not contain an inherent purpose.
+
+Society offers many answers, but those answers are not all universal truths. Some are useful arrangements. Some are cultural traditions. Some are commercial incentives. Some are beliefs. Some are expectations maintained because people have become accustomed to them.
+
+They deserve examination.
+
+Education should be judged by its outcomes. Religious authority should be accountable for its conduct. Social platforms should be scrutinised for the incentives built into their products. Economic and social expectations should not be mistaken for laws of nature.
+
+None of these criticisms requires pretending that every institution is corrupt or that every person is deceived.
+
+The point is to distinguish what can be demonstrated from what is merely repeated.
+
+Perhaps life has no predetermined destination. Perhaps the purposes people pursue are constructed rather than discovered. Neither possibility gives society the authority to dictate what every individual must become.
+
+Question the assumptions. Examine the evidence. Challenge the institutions. Apply the same scrutiny to your own beliefs.
+
+> **A conclusion is not more truthful because it is uncomfortable. It is more defensible when its reasoning survives examination.**
