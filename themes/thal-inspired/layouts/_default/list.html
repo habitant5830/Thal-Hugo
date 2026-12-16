@@ -1,0 +1,21 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+
+{{ .Content }}
+
+<ul>
+  {{ range .Pages }}
+  <li>
+    <a href="{{ .RelPermalink }}"> {{ .LinkTitle }} </a>
+
+    {{ with .Date }} {{ $dateMachine := .Format "2006-01-02" }} {{ $dateHuman :=
+    .Format "January 2, 2006" }}
+
+    <time class="post-list-date" datetime="{{ $dateMachine }}">
+      {{ $dateHuman }}
+    </time>
+    {{ end }}
+  </li>
+  {{ end }}
+</ul>
+{{ end }}

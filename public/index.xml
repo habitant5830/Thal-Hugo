@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Thal</title>
+    <link>https://example.org/</link>
+    <description>Recent content on Thal</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://example.org/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>My First Post</title>
+      <link>https://example.org/posts/my-first-post/</link>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://example.org/posts/my-first-post/</guid>
+      <description>This is my first article using the Thal-inspired Hugo theme.&#xA;Why Hugo? Hugo makes it possible to build static websites using Markdown, HTML, CSS and templates.&#xA;No database. No application server.</description>
+    </item>
+    <item>
+      <title>Contact</title>
+      <link>https://example.org/contact/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://example.org/contact/</guid>
+      <description>Let&amp;rsquo;s Connect Whether you want to get in touch, explore my work, or join a conversation, you&amp;rsquo;re always welcome here.&#xA;Get in Touch Have a question, an idea, or something to share? Feel free to reach out.&#xA;Email: fool-chevy-spotter@duck.com GitHub: habitant5830 Join the Community Find your people, exchange ideas, share discoveries, and take part in the conversations.&#xA;Lemmy A community for Kerala Linux users and enthusiasts. Share knowledge, discuss Linux, and connect with others.</description>
+    </item>
+    <item>
+      <title>Profile</title>
+      <link>https://example.org/profile/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://example.org/profile/</guid>
+      <description>A static site. No ads, no tracking, no analytics, no affiliate links. Source is public. Verify it.&#xA;I write about FOSS, privacy, Linux, and whatever else surfaces. No credentials. No references. Just notes from my own testing.&#xA;If it&amp;rsquo;s not what you came for, close the tab.</description>
+    </item>
+  </channel>
+</rss>

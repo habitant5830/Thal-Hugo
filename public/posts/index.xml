@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Posts on Thal</title>
+    <link>https://example.org/posts/</link>
+    <description>Recent content in Posts on Thal</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://example.org/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>My First Post</title>
+      <link>https://example.org/posts/my-first-post/</link>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://example.org/posts/my-first-post/</guid>
+      <description>This is my first article using the Thal-inspired Hugo theme.&#xA;Why Hugo? Hugo makes it possible to build static websites using Markdown, HTML, CSS and templates.&#xA;No database. No application server.</description>
+    </item>
+  </channel>
+</rss>

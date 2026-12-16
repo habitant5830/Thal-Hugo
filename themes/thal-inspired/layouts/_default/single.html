@@ -1,0 +1,15 @@
+{{ define "main" }}
+<article>
+  <h1>{{ .Title }}</h1>
+
+  {{ with .Date }} {{ $dateMachine := .Format "2006-01-02" }} {{ $dateHuman :=
+  .Format "January 2, 2006" }}
+
+  <time class="post-date" datetime="{{ $dateMachine }}">
+    {{ $dateHuman }}
+  </time>
+  {{ end }}
+
+  <div>{{ .Content }}</div>
+</article>
+{{ end }}

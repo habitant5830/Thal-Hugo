@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{ .Title }} | {{ site.Title }}</title>
+
+    {{ with resources.Get "css/main.css" }} {{ $style := . | minify |
+    fingerprint }}
+    <link
+      rel="stylesheet"
+      href="{{ $style.RelPermalink }}"
+      integrity="{{ $style.Data.Integrity }}"
+      crossorigin="anonymous"
+    />
+    {{ end }}
+    <link rel="icon" type="image/png" href="/images/favicon.png" />
+
+    <script src="/js/themes.js" defer></script>
+    <script src="/js/palette.js" defer></script>
+    <script src="/js/theme-controls.js" defer></script>
+  </head>
+  <body>
+    {{ partial "header.html" . }}
+
+    <main>{{ block "main" . }}{{ end }}</main>
+
+    <footer>{{ partial "footer.html" . }}</footer>
+  </body>
+</html>
