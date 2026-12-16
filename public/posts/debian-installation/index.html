@@ -1,173 +1,16 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-
-    <title>
-       Debian Post Install Guide for Modern Hardware | Thal 
-    </title>
-
-     
-    <meta
-      name="description"
-      content="Debian is a well-known rock-solid Linux distribution. Because of its stability over many rolling and semi-rolling linux distributions, many LTS-based Linux …"
-    />
-     
-
-    <link rel="canonical" href="https://thal-bm3.pages.dev/posts/debian-installation/" />
-
-    <meta property="og:site_name" content="Thal" />
-    <meta property="og:title" content="Debian Post Install Guide for Modern Hardware" />
-    <meta property="og:url" content="https://thal-bm3.pages.dev/posts/debian-installation/" />
-    <meta
-      property="og:type"
-      content="article"
-    />
-
-     
-    <meta
-      property="og:description"
-      content="Debian is a well-known rock-solid Linux distribution. Because of its stability over many rolling and semi-rolling linux distributions, many LTS-based Linux …"
-    />
-     
-    <meta
-      property="article:published_time"
-      content="2026-12-11T00:00:00Z"
-    />
-      
-    <link
-      rel="stylesheet"
-      href="/css/main.min.cb2e2259acc646dc8cd1824f535a1ed9b9ec062b6ddc38ef10d76bf710e32796.css"
-      integrity="sha256-yy4iWazGRtyM0YJPU1oe2bnsBitt3DjvENdr9xDjJ5Y="
-      crossorigin="anonymous"
-    />
-    
-
-    <link rel="icon" type="image/png" href="/images/favicon.png" />
-
-     
-
-    <script
-      src="/js/theme.min.6b4cf5beff7483f465751c5f35bf6ec1ae17da3d77d633974d6f8cf43318818e.js"
-      integrity="sha256-a0z1vv90g/RldRxfNb9uwa4X2j131jOXTW&#43;M9DMYgY4="
-      crossorigin="anonymous"
-      defer
-    ></script>
-
-        
-    <script
-      src="/js/code-copy.min.d1c7b72f006fd16bbc67f8dc72ee0d4c4c41965ef2e289afaf875fe67d7ce721.js"
-      integrity="sha256-0ce3LwBv0Wu8Z/jccu4NTExBll7y4omvr4df5n185yE="
-      crossorigin="anonymous"
-      defer
-    ></script>
-     
-  </head>
-
-  <body>
-    <header class="site-header">
-  <a class="site-title" href="/">
-    Thal
-  </a>
-
-  <nav class="site-nav" aria-label="Main navigation">
-    
-    <a href="/">Home</a>
-    
-    <a href="/posts/">Posts</a>
-    
-    <a href="/projects/">Projects</a>
-    
-    <a href="/profile/">Profile</a>
-    
-    <a href="/contact/">Contact</a>
-    
-  </nav>
-
-  <div class="theme-controls">
-    <button
-      id="theme-toggle"
-      type="button"
-      aria-label="Switch to dark mode"
-      title="Toggle colour mode"
-    >
-      ☼
-    </button>
-
-    <select id="theme-palette" aria-label="Choose colour palette"></select>
-  </div>
-</header>
-
-
-    <main>
-<article id="article">
-  <h1>Debian Post Install Guide for Modern Hardware</h1>
-
-    
-  <time class="post-date" datetime="2026-12-11">
-    December 11, 2026
-  </time>
-   
-  <aside class="article-toc" aria-label="Table of contents">
-    <details open>
-      <summary>On this page</summary>
-      <nav id="TableOfContents">
-  <ul>
-    <li><a href="#enable-sudo-access">Enable Sudo Access</a></li>
-    <li><a href="#modernize-apt-sources">Modernize APT Sources</a></li>
-    <li><a href="#configure-repositories">Configure Repositories</a>
-      <ul>
-        <li><a href="#add-backports">Add backports</a></li>
-      </ul>
-    </li>
-    <li><a href="#install-microcode-and-firmware">Install Microcode and Firmware</a>
-      <ul>
-        <li><a href="#microcode">Microcode</a></li>
-        <li><a href="#firmware">Firmware</a></li>
-      </ul>
-    </li>
-    <li><a href="#install-gpu-drivers">Install GPU Drivers</a>
-      <ul>
-        <li><a href="#intel">Intel</a></li>
-        <li><a href="#amd">AMD</a></li>
-        <li><a href="#nvidia">NVIDIA</a></li>
-      </ul>
-    </li>
-    <li><a href="#power-management">Power Management</a>
-      <ul>
-        <li><a href="#gnome-or-kde-power-profiles-daemon">GNOME or KDE (power-profiles-daemon)</a></li>
-        <li><a href="#lighter-des-tlp">Lighter DEs (TLP)</a></li>
-      </ul>
-    </li>
-    <li><a href="#install-multimedia-codecs">Install Multimedia Codecs</a></li>
-    <li><a href="#firmware-updates-using-fwupd">Firmware Updates Using fwupd</a></li>
-    <li><a href="#install-and-set-up-flatpak">Install and Set Up Flatpak</a></li>
-  </ul>
-</nav>
-    </details>
-  </aside>
-  
-
-  <div class="article-content"><p>Debian is a well-known rock-solid Linux distribution. Because of its stability over many rolling and semi-rolling linux distributions, many LTS-based Linux distributions like Ubuntu, Tails, Kali Linux, etc. chose Debian as a base.</p>
-<p>Even though Debian is much more mature and stable, by default it is designed for older hardware-based systems and doesn&rsquo;t give a good performance on modern hardware out of the box.</p>
-<p>I would like to give you some advice on how to make Debian excellently supported enough to daily drive on your modern laptop or desktop systems. Let&rsquo;s dive in.</p>
-<h2 id="enable-sudo-access">Enable Sudo Access</h2>
-<p>The first thing to do is enable sudo access for the user currently logged in if you didn&rsquo;t do it while in the installation process.</p>
-<p>Open the terminal and log in as root:</p>
-<pre tabindex="0"><code>su -
-</code></pre><p>Add the username to the sudo group:</p>
-<pre tabindex="0"><code>usermod -aG sudo &lt;-username-&gt;
-</code></pre><p>Log out, then log back in or just perform a reboot.</p>
-<h2 id="modernize-apt-sources">Modernize APT Sources</h2>
-<p>If you installed from the netinst ISO, your sources are likely in the legacy one-line format in <code>/etc/apt/sources.list</code>. Debian 13 uses the deb822 format (multi-line <code>.sources</code> files under <code>/etc/apt/sources.list.d/</code>). You can convert everything in one shot:</p>
-<pre tabindex="0"><code>sudo apt modernize-sources
-</code></pre><p>This rewrites your legacy entries into <code>/etc/apt/sources.list.d/debian.sources</code> in the modern format. After this step, you&rsquo;ll edit that file going forward.</p>
-<h2 id="configure-repositories">Configure Repositories</h2>
-<p>Open the sources file that was just created:</p>
-<pre tabindex="0"><code>sudo nano /etc/apt/sources.list.d/debian.sources
-</code></pre><p>Make sure the <code>Components</code> line includes <code>non-free</code> and <code>non-free-firmware</code> alongside <code>main</code> and <code>contrib</code>. The final file should look like this:</p>
-<pre tabindex="0"><code>Types: deb
+<!doctype html><html lang=en><head><meta charset=UTF-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Debian Post Install Guide for Modern Hardware | Thal
+</title><meta name=description content="Debian is a well-known rock-solid Linux distribution. Because of its stability over many rolling and semi-rolling linux distributions, many LTS-based Linux …"><link rel=canonical href=https://thal-bm3.pages.dev/posts/debian-installation/><meta property="og:site_name" content="Thal"><meta property="og:title" content="Debian Post Install Guide for Modern Hardware"><meta property="og:url" content="https://thal-bm3.pages.dev/posts/debian-installation/"><meta property="og:type" content="article"><meta property="og:description" content="Debian is a well-known rock-solid Linux distribution. Because of its stability over many rolling and semi-rolling linux distributions, many LTS-based Linux …"><meta property="article:published_time" content="2026-12-11T00:00:00Z"><link rel=stylesheet href=/css/main.min.9730aaef8a78c44708e91aaac8dccbdbbfb0c9ef2b4051c914aa95171cd60f3e.css integrity="sha256-lzCq74p4xEcI6RqqyNzL27+wye8rQFHJFKqVFxzWDz4=" crossorigin=anonymous><link rel=icon type=image/png href=/images/favicon.png><script src=/js/theme.min.6b4cf5beff7483f465751c5f35bf6ec1ae17da3d77d633974d6f8cf43318818e.js integrity="sha256-a0z1vv90g/RldRxfNb9uwa4X2j131jOXTW+M9DMYgY4=" crossorigin=anonymous defer></script><script src=/js/code-copy.min.d1c7b72f006fd16bbc67f8dc72ee0d4c4c41965ef2e289afaf875fe67d7ce721.js integrity="sha256-0ce3LwBv0Wu8Z/jccu4NTExBll7y4omvr4df5n185yE=" crossorigin=anonymous defer></script></head><body><header class=site-header><a class=site-title href=/>Thal</a><nav class=site-nav aria-label="Main navigation"><a href=/>Home</a>
+<a href=/posts/>Posts</a>
+<a href=/projects/>Projects</a>
+<a href=/profile/>Profile</a>
+<a href=/contact/>Contact</a></nav><div class=theme-controls><button id=theme-toggle type=button aria-label="Switch to dark mode" title="Toggle colour mode">
+☼
+</button>
+<select id=theme-palette aria-label="Choose colour palette"></select></div></header><main><article id=article><h1>Debian Post Install Guide for Modern Hardware</h1><time class=post-date datetime=2026-12-11>December 11, 2026</time><aside class=article-toc aria-label="Table of contents"><details open><summary>On this page</summary><nav id=TableOfContents><ul><li><a href=#enable-sudo-access>Enable Sudo Access</a></li><li><a href=#modernize-apt-sources>Modernize APT Sources</a></li><li><a href=#configure-repositories>Configure Repositories</a><ul><li><a href=#add-backports>Add backports</a></li></ul></li><li><a href=#install-microcode-and-firmware>Install Microcode and Firmware</a><ul><li><a href=#microcode>Microcode</a></li><li><a href=#firmware>Firmware</a></li></ul></li><li><a href=#install-gpu-drivers>Install GPU Drivers</a><ul><li><a href=#intel>Intel</a></li><li><a href=#amd>AMD</a></li><li><a href=#nvidia>NVIDIA</a></li></ul></li><li><a href=#power-management>Power Management</a><ul><li><a href=#gnome-or-kde-power-profiles-daemon>GNOME or KDE (power-profiles-daemon)</a></li><li><a href=#lighter-des-tlp>Lighter DEs (TLP)</a></li></ul></li><li><a href=#install-multimedia-codecs>Install Multimedia Codecs</a></li><li><a href=#firmware-updates-using-fwupd>Firmware Updates Using fwupd</a></li><li><a href=#install-and-set-up-flatpak>Install and Set Up Flatpak</a></li></ul></nav></details></aside><div class=article-content><p>Debian is a well-known rock-solid Linux distribution. Because of its stability over many rolling and semi-rolling linux distributions, many LTS-based Linux distributions like Ubuntu, Tails, Kali Linux, etc. chose Debian as a base.</p><p>Even though Debian is much more mature and stable, by default it is designed for older hardware-based systems and doesn&rsquo;t give a good performance on modern hardware out of the box.</p><p>I would like to give you some advice on how to make Debian excellently supported enough to daily drive on your modern laptop or desktop systems. Let&rsquo;s dive in.</p><h2 id=enable-sudo-access>Enable Sudo Access</h2><p>The first thing to do is enable sudo access for the user currently logged in if you didn&rsquo;t do it while in the installation process.</p><p>Open the terminal and log in as root:</p><pre tabindex=0><code>su -
+</code></pre><p>Add the username to the sudo group:</p><pre tabindex=0><code>usermod -aG sudo &lt;-username-&gt;
+</code></pre><p>Log out, then log back in or just perform a reboot.</p><h2 id=modernize-apt-sources>Modernize APT Sources</h2><p>If you installed from the netinst ISO, your sources are likely in the legacy one-line format in <code>/etc/apt/sources.list</code>. Debian 13 uses the deb822 format (multi-line <code>.sources</code> files under <code>/etc/apt/sources.list.d/</code>). You can convert everything in one shot:</p><pre tabindex=0><code>sudo apt modernize-sources
+</code></pre><p>This rewrites your legacy entries into <code>/etc/apt/sources.list.d/debian.sources</code> in the modern format. After this step, you&rsquo;ll edit that file going forward.</p><h2 id=configure-repositories>Configure Repositories</h2><p>Open the sources file that was just created:</p><pre tabindex=0><code>sudo nano /etc/apt/sources.list.d/debian.sources
+</code></pre><p>Make sure the <code>Components</code> line includes <code>non-free</code> and <code>non-free-firmware</code> alongside <code>main</code> and <code>contrib</code>. The final file should look like this:</p><pre tabindex=0><code>Types: deb
 URIs: https://deb.debian.org/debian
 Suites: trixie trixie-updates
 Components: main contrib non-free non-free-firmware
@@ -178,118 +21,51 @@ URIs: https://security.debian.org/debian-security
 Suites: trixie-security
 Components: main contrib non-free non-free-firmware
 Signed-By: /usr/share/keyrings/debian-archive-keyring.gpg
-</code></pre><p><code>non-free</code> is where GPU drivers, proprietary codecs, and other binary-only packages live. <code>non-free-firmware</code> is where hardware firmware blobs (Wi-Fi cards, Bluetooth, etc.) are stored. You want both enabled for a modern system.</p>
-<h3 id="add-backports">Add backports</h3>
-<p>Backports gives you newer kernels, Mesa, and other packages backported from testing without leaving stable. Create a separate file:</p>
-<pre tabindex="0"><code>sudo nano /etc/apt/sources.list.d/debian-backports.sources
-</code></pre><p>Paste in:</p>
-<pre tabindex="0"><code>Types: deb
+</code></pre><p><code>non-free</code> is where GPU drivers, proprietary codecs, and other binary-only packages live. <code>non-free-firmware</code> is where hardware firmware blobs (Wi-Fi cards, Bluetooth, etc.) are stored. You want both enabled for a modern system.</p><h3 id=add-backports>Add backports</h3><p>Backports gives you newer kernels, Mesa, and other packages backported from testing without leaving stable. Create a separate file:</p><pre tabindex=0><code>sudo nano /etc/apt/sources.list.d/debian-backports.sources
+</code></pre><p>Paste in:</p><pre tabindex=0><code>Types: deb
 URIs: https://deb.debian.org/debian
 Suites: trixie-backports
 Components: main contrib non-free non-free-firmware
 Signed-By: /usr/share/keyrings/debian-archive-keyring.gpg
-</code></pre><p>You don&rsquo;t install from backports by default. It&rsquo;s there so you can pull a specific newer package when you need it, like a newer kernel:</p>
-<pre tabindex="0"><code>sudo apt -t trixie-backports install linux-image-amd64
-</code></pre><p>Update and upgrade:</p>
-<pre tabindex="0"><code>sudo apt update &amp;&amp; sudo apt upgrade
-</code></pre><h2 id="install-microcode-and-firmware">Install Microcode and Firmware</h2>
-<p>Microcode patches fix CPU bugs and improve performance. Firmware blobs are required for Wi-Fi, Bluetooth, and other hardware to function properly.</p>
-<h3 id="microcode">Microcode</h3>
-<pre tabindex="0"><code># Intel
+</code></pre><p>You don&rsquo;t install from backports by default. It&rsquo;s there so you can pull a specific newer package when you need it, like a newer kernel:</p><pre tabindex=0><code>sudo apt -t trixie-backports install linux-image-amd64
+</code></pre><p>Update and upgrade:</p><pre tabindex=0><code>sudo apt update &amp;&amp; sudo apt upgrade
+</code></pre><h2 id=install-microcode-and-firmware>Install Microcode and Firmware</h2><p>Microcode patches fix CPU bugs and improve performance. Firmware blobs are required for Wi-Fi, Bluetooth, and other hardware to function properly.</p><h3 id=microcode>Microcode</h3><pre tabindex=0><code># Intel
 sudo apt install intel-microcode
 
 # AMD
 sudo apt install amd64-microcode
-</code></pre><h3 id="firmware">Firmware</h3>
-<pre tabindex="0"><code>sudo apt install firmware-linux firmware-linux-nonfree firmware-misc-nonfree
-</code></pre><p>After installing firmware, reboot so the new blobs are loaded:</p>
-<pre tabindex="0"><code>sudo reboot
-</code></pre><h2 id="install-gpu-drivers">Install GPU Drivers</h2>
-<p>Which packages you need depends on your GPU vendor. Check what you have:</p>
-<pre tabindex="0"><code>lspci | grep -i vga
-</code></pre><h3 id="intel">Intel</h3>
-<p>Intel integrated and discrete (Arc) GPUs work out of the box with the open-source Mesa driver. No extra packages needed. If you want a newer Mesa version for newer hardware:</p>
-<pre tabindex="0"><code>sudo apt -t trixie-backports install mesa-utils libgl1-mesa-dri
-</code></pre><h3 id="amd">AMD</h3>
-<p>AMD GPUs (Radeon and integrated) also work out of the box with Mesa&rsquo;s RADV driver. No extra packages needed. For newer GPUs (RDNA3+):</p>
-<pre tabindex="0"><code>sudo apt -t trixie-backports install mesa-utils libgl1-mesa-dri
-</code></pre><h3 id="nvidia">NVIDIA</h3>
-<p>NVIDIA requires the proprietary driver from the non-free repository. Install kernel headers first (required for DKMS to build the module):</p>
-<pre tabindex="0"><code>sudo apt install linux-headers-amd64
-</code></pre><p>Then install the driver. For most GPUs (Turing / RTX 20xx and newer), use the open kernel module flavor:</p>
-<pre tabindex="0"><code>sudo apt install nvidia-open-kernel-dkms nvidia-driver
-</code></pre><p>For older GPUs (Maxwell, Pascal, Volta), use the proprietary flavor instead:</p>
-<pre tabindex="0"><code>sudo apt install nvidia-kernel-dkms nvidia-driver
-</code></pre><p>If you&rsquo;re unsure which one to pick, run <code>nvidia-detect</code> first and follow its recommendation.</p>
-<p>Reboot after installing the NVIDIA driver.</p>
-<h2 id="power-management">Power Management</h2>
-<p>The right tool depends on your desktop environment. They are mutually exclusive, so pick one.</p>
-<h3 id="gnome-or-kde-power-profiles-daemon">GNOME or KDE (power-profiles-daemon)</h3>
-<p>Both GNOME and KDE integrate with <code>power-profiles-daemon</code> by default. You&rsquo;ll see a Performance / Balanced / Battery Saver switch in your power settings. It&rsquo;s usually already installed. If not:</p>
-<pre tabindex="0"><code>sudo apt install power-profiles-daemon
-</code></pre><p>You can also control it from the terminal:</p>
-<pre tabindex="0"><code># List available profiles
+</code></pre><h3 id=firmware>Firmware</h3><pre tabindex=0><code>sudo apt install firmware-linux firmware-linux-nonfree firmware-misc-nonfree
+</code></pre><p>After installing firmware, reboot so the new blobs are loaded:</p><pre tabindex=0><code>sudo reboot
+</code></pre><h2 id=install-gpu-drivers>Install GPU Drivers</h2><p>Which packages you need depends on your GPU vendor. Check what you have:</p><pre tabindex=0><code>lspci | grep -i vga
+</code></pre><h3 id=intel>Intel</h3><p>Intel integrated and discrete (Arc) GPUs work out of the box with the open-source Mesa driver. No extra packages needed. If you want a newer Mesa version for newer hardware:</p><pre tabindex=0><code>sudo apt -t trixie-backports install mesa-utils libgl1-mesa-dri
+</code></pre><h3 id=amd>AMD</h3><p>AMD GPUs (Radeon and integrated) also work out of the box with Mesa&rsquo;s RADV driver. No extra packages needed. For newer GPUs (RDNA3+):</p><pre tabindex=0><code>sudo apt -t trixie-backports install mesa-utils libgl1-mesa-dri
+</code></pre><h3 id=nvidia>NVIDIA</h3><p>NVIDIA requires the proprietary driver from the non-free repository. Install kernel headers first (required for DKMS to build the module):</p><pre tabindex=0><code>sudo apt install linux-headers-amd64
+</code></pre><p>Then install the driver. For most GPUs (Turing / RTX 20xx and newer), use the open kernel module flavor:</p><pre tabindex=0><code>sudo apt install nvidia-open-kernel-dkms nvidia-driver
+</code></pre><p>For older GPUs (Maxwell, Pascal, Volta), use the proprietary flavor instead:</p><pre tabindex=0><code>sudo apt install nvidia-kernel-dkms nvidia-driver
+</code></pre><p>If you&rsquo;re unsure which one to pick, run <code>nvidia-detect</code> first and follow its recommendation.</p><p>Reboot after installing the NVIDIA driver.</p><h2 id=power-management>Power Management</h2><p>The right tool depends on your desktop environment. They are mutually exclusive, so pick one.</p><h3 id=gnome-or-kde-power-profiles-daemon>GNOME or KDE (power-profiles-daemon)</h3><p>Both GNOME and KDE integrate with <code>power-profiles-daemon</code> by default. You&rsquo;ll see a Performance / Balanced / Battery Saver switch in your power settings. It&rsquo;s usually already installed. If not:</p><pre tabindex=0><code>sudo apt install power-profiles-daemon
+</code></pre><p>You can also control it from the terminal:</p><pre tabindex=0><code># List available profiles
 powerprofilesctl list
 
 # Set a profile
 sudo powerprofilesctl set performance
-</code></pre><p>A sensible laptop setup:</p>
-<p>State</p>
-<p>Profile</p>
-<p>On AC Power</p>
-<p>performance</p>
-<p>On Battery</p>
-<p>balanced</p>
-<p>On Low Battery</p>
-<p>power-saver</p>
-<h3 id="lighter-des-tlp">Lighter DEs (TLP)</h3>
-<p>If you&rsquo;re on XFCE, MATE, Cinnamon, or a bare window manager, install TLP instead. It gives you more granular control (Wi-Fi power save, USB autosuspend, disk spin-down, NVMe APST) and works without DE integration:</p>
-<pre tabindex="0"><code>sudo apt install tlp tlp-rdw
+</code></pre><p>A sensible laptop setup:</p><p>State</p><p>Profile</p><p>On AC Power</p><p>performance</p><p>On Battery</p><p>balanced</p><p>On Low Battery</p><p>power-saver</p><h3 id=lighter-des-tlp>Lighter DEs (TLP)</h3><p>If you&rsquo;re on XFCE, MATE, Cinnamon, or a bare window manager, install TLP instead. It gives you more granular control (Wi-Fi power save, USB autosuspend, disk spin-down, NVMe APST) and works without DE integration:</p><pre tabindex=0><code>sudo apt install tlp tlp-rdw
 sudo systemctl enable --now tlp
-</code></pre><p>TLP works well out of the box for most people. If you want to tweak things, the config is at <code>/etc/tlp.conf</code>.</p>
-<blockquote>
-<p>Note: TLP and power-profiles-daemon conflict. If you install TLP on a system that already has PPD, remove it first: <code>sudo apt purge power-profiles-daemon</code></p>
-</blockquote>
-<h2 id="install-multimedia-codecs">Install Multimedia Codecs</h2>
-<p>With <code>non-free</code> enabled, you can install the full codec stack directly from the official repos. No third-party repository needed:</p>
-<pre tabindex="0"><code>sudo apt install \
+</code></pre><p>TLP works well out of the box for most people. If you want to tweak things, the config is at <code>/etc/tlp.conf</code>.</p><blockquote><p>Note: TLP and power-profiles-daemon conflict. If you install TLP on a system that already has PPD, remove it first: <code>sudo apt purge power-profiles-daemon</code></p></blockquote><h2 id=install-multimedia-codecs>Install Multimedia Codecs</h2><p>With <code>non-free</code> enabled, you can install the full codec stack directly from the official repos. No third-party repository needed:</p><pre tabindex=0><code>sudo apt install \
   libavcodec-extra \
   gstreamer1.0-plugins-good \
   gstreamer1.0-plugins-bad \
   gstreamer1.0-plugins-ugly \
   gstreamer1.0-libav \
   gstreamer1.0-pulseaudio
-</code></pre><p>This covers H.264, H.265, AAC, MP4, and most other common formats in browsers and media players.</p>
-<h2 id="firmware-updates-using-fwupd">Firmware Updates Using fwupd</h2>
-<blockquote>
-<p>If you&rsquo;re on KDE you can do all updates, including apt, flatpak, and firmware, via Plasma Discover. On GNOME, use GNOME Software. If you prefer checking firmware updates manually from the terminal, use this:</p>
-</blockquote>
-<p>Install fwupd:</p>
-<pre tabindex="0"><code>sudo apt install fwupd
-</code></pre><p>Check for updates:</p>
-<pre tabindex="0"><code>fwupdmgr refresh
-</code></pre><p>Get available updates:</p>
-<pre tabindex="0"><code>fwupdmgr get-updates
-</code></pre><p>Apply updates:</p>
-<pre tabindex="0"><code>fwupdmgr update
-</code></pre><h2 id="install-and-set-up-flatpak">Install and Set Up Flatpak</h2>
-<p>Install flatpak:</p>
-<pre tabindex="0"><code>sudo apt install flatpak
-</code></pre><p>Add the Flathub integration for your desktop environment:</p>
-<pre tabindex="0"><code># GNOME
+</code></pre><p>This covers H.264, H.265, AAC, MP4, and most other common formats in browsers and media players.</p><h2 id=firmware-updates-using-fwupd>Firmware Updates Using fwupd</h2><blockquote><p>If you&rsquo;re on KDE you can do all updates, including apt, flatpak, and firmware, via Plasma Discover. On GNOME, use GNOME Software. If you prefer checking firmware updates manually from the terminal, use this:</p></blockquote><p>Install fwupd:</p><pre tabindex=0><code>sudo apt install fwupd
+</code></pre><p>Check for updates:</p><pre tabindex=0><code>fwupdmgr refresh
+</code></pre><p>Get available updates:</p><pre tabindex=0><code>fwupdmgr get-updates
+</code></pre><p>Apply updates:</p><pre tabindex=0><code>fwupdmgr update
+</code></pre><h2 id=install-and-set-up-flatpak>Install and Set Up Flatpak</h2><p>Install flatpak:</p><pre tabindex=0><code>sudo apt install flatpak
+</code></pre><p>Add the Flathub integration for your desktop environment:</p><pre tabindex=0><code># GNOME
 sudo apt install gnome-software-plugin-flatpak
 
 # KDE
 sudo apt install plasma-discover-backend-flatpak
-</code></pre><p>Add the Flathub repository:</p>
-<pre tabindex="0"><code>sudo flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
-</code></pre><p>Now reboot the system. That&rsquo;s it; everything should work perfectly as expected.</p>
-</div>
-</article>
-</main>
-
-    <footer><p>Created with Hugo.</p>
-<p>Copyright 2026. All rights reserved.</p>
-</footer>
-  </body>
-</html>
+</code></pre><p>Add the Flathub repository:</p><pre tabindex=0><code>sudo flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+</code></pre><p>Now reboot the system. That&rsquo;s it; everything should work perfectly as expected.</p></div></article></main><footer><p>Created with Hugo.</p><p>Copyright 2026. All rights reserved.</p></footer></body></html>
