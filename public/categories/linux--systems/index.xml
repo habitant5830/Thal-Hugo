@@ -1,7 +1,33 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Linux &amp; Systems on Thal</title><link>https://thal-bm3.pages.dev/categories/linux--systems/</link><description>Recent content in Linux &amp; Systems on Thal</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://thal-bm3.pages.dev/categories/linux--systems/index.xml" rel="self" type="application/rss+xml"/><item><title>Void Linux Installation and Configuration</title><link>https://thal-bm3.pages.dev/posts/void-installation/</link><pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate><guid>https://thal-bm3.pages.dev/posts/void-installation/</guid><description>This guide assumes the glibc ISO and a USB drive of at least 4 GB. Back up important data before changing partitions or installing an operating system. Package availability can vary; check XBPS if a package cannot be found.
-Install Void Linux Boot from the installation USB and log in to the live environment.
-Start the installer:
-void-installer Set the keyboard layout, network, mirror, hostname, locale, timezone, root password, and user account in the installer.</description></item><item><title>Debian Post Install Guide for Modern Hardware</title><link>https://thal-bm3.pages.dev/posts/debian-installation/</link><pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate><guid>https://thal-bm3.pages.dev/posts/debian-installation/</guid><description>Debian is a well-known rock-solid Linux distribution. Because of its stability over many rolling and semi-rolling linux distributions, many LTS-based Linux distributions like Ubuntu, Tails, Kali Linux, etc. chose Debian as a base.
-Even though Debian is much more mature and stable, by default it is designed for older hardware-based systems and doesn&amp;rsquo;t give a good performance on modern hardware out of the box.
-I would like to give you some advice on how to make Debian excellently supported enough to daily drive on your modern laptop or desktop systems.</description></item><item><title>openSUSE: A Practical Guide</title><link>https://thal-bm3.pages.dev/posts/opensuse/</link><pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate><guid>https://thal-bm3.pages.dev/posts/opensuse/</guid><description>openSUSE is a Linux distribution family with two main editions: Leap (fixed release, tracks SUSE Linux Enterprise) and Tumbleweed (rolling release, gated by openQA automated testing). Both use RPM packages, the zypper package manager, and Btrfs with Snapper snapshots by default.
-Trait Leap 16 Tumbleweed Release model Fixed, annual minor releases Rolling snapshots Kernel 6.12 LTS 7.2 (current) Update command zypper update zypper dup Support window 24 months per minor release Continuous while updating CPU baseline x86-64-v2 (SSE4.</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Linux &amp; Systems on Thal</title>
+    <link>https://thal-bm3.pages.dev/categories/linux--systems/</link>
+    <description>Recent content in Linux &amp; Systems on Thal</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://thal-bm3.pages.dev/categories/linux--systems/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Void Linux Installation and Configuration</title>
+      <link>https://thal-bm3.pages.dev/posts/void-installation/</link>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://thal-bm3.pages.dev/posts/void-installation/</guid>
+      <description>This guide assumes the glibc ISO and a USB drive of at least 4 GB. Back up important data before changing partitions or installing an operating system. Package availability can vary; check XBPS if a package cannot be found.&#xA;Install Void Linux Boot from the installation USB and log in to the live environment.&#xA;Start the installer:&#xA;void-installer Set the keyboard layout, network, mirror, hostname, locale, timezone, root password, and user account in the installer.</description>
+    </item>
+    <item>
+      <title>Debian Post Install Guide for Modern Hardware</title>
+      <link>https://thal-bm3.pages.dev/posts/debian-installation/</link>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://thal-bm3.pages.dev/posts/debian-installation/</guid>
+      <description>Debian is a well-known rock-solid Linux distribution. Because of its stability over many rolling and semi-rolling linux distributions, many LTS-based Linux distributions like Ubuntu, Tails, Kali Linux, etc. chose Debian as a base.&#xA;Even though Debian is much more mature and stable, by default it is designed for older hardware-based systems and doesn&amp;rsquo;t give a good performance on modern hardware out of the box.&#xA;I would like to give you some advice on how to make Debian excellently supported enough to daily drive on your modern laptop or desktop systems.</description>
+    </item>
+    <item>
+      <title>openSUSE: A Practical Guide</title>
+      <link>https://thal-bm3.pages.dev/posts/opensuse/</link>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://thal-bm3.pages.dev/posts/opensuse/</guid>
+      <description>openSUSE is a Linux distribution family with two main editions: Leap (fixed release, tracks SUSE Linux Enterprise) and Tumbleweed (rolling release, gated by openQA automated testing). Both use RPM packages, the zypper package manager, and Btrfs with Snapper snapshots by default.&#xA;Trait Leap 16 Tumbleweed Release model Fixed, annual minor releases Rolling snapshots Kernel 6.12 LTS 7.2 (current) Update command zypper update zypper dup Support window 24 months per minor release Continuous while updating CPU baseline x86-64-v2 (SSE4.</description>
+    </item>
+  </channel>
+</rss>

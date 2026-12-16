@@ -3,6 +3,7 @@ title = "Social Media: Connection, Loneliness, and Attention"
 date = 2026-12-09
 categories = ["Digital Wellbeing"]
 tags = ["DIGITAL WELLBEING"]
+aliases = ["/posts/social-media.html"]
 +++
 
 Social media has made communication easier than at almost any other point in history. People can maintain contact across countries, share experiences, discover communities, and communicate without being physically present. Yet greater access to communication does not necessarily mean that people feel more connected.

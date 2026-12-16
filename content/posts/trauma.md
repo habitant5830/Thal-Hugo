@@ -3,6 +3,7 @@ title = "Trauma: Its Effects, Misconceptions, and Recovery"
 date = 2026-12-09
 categories = ["Philosophy & Psychology"]
 tags = ["PSYCHOLOGY"]
+aliases = ["/posts/trauma.html"]
 +++
 
 Trauma is frequently discussed in modern conversations about mental health. The term appears in discussions about relationships, childhood experiences, anxiety, depression, and everyday difficulties. However, it is often used so broadly that its meaning becomes unclear.

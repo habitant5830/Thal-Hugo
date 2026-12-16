@@ -3,6 +3,7 @@ title = "VPNs: Network Privacy and Anonymity"
 date = 2026-12-01
 categories = ["Privacy & Security"]
 tags = ["PRIVACY"]
+aliases = ["/posts/vpn.html"]
 +++
 
 A significant amount of information about your internet activity is visible to the networks and services your traffic passes through. Your internet service provider can observe connection metadata, websites can identify visitors through IP addresses and browser characteristics, and applications may collect information about your device and behaviour.

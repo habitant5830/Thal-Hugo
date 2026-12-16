@@ -4,6 +4,7 @@ date = 2026-12-15
 categories = ["Personal"]
 tags = ["CINEMA"]
 url = "/posts/sadayam-1992/"
+aliases = ["/posts/sadayam-1992.html"]
 +++
 
 There are films you watch, appreciate and eventually forget. Then there are films that leave something behind, something you cannot quite explain, even after the screen goes dark.

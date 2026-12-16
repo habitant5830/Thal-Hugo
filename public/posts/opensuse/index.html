@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en">
-  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
@@ -15,11 +15,11 @@
     />
      
 
-    <link rel="canonical" href="http://localhost:1313/posts/opensuse/" />
+    <link rel="canonical" href="https://thal-bm3.pages.dev/posts/opensuse/" />
 
     <meta property="og:site_name" content="Thal" />
     <meta property="og:title" content="openSUSE: A Practical Guide" />
-    <meta property="og:url" content="http://localhost:1313/posts/opensuse/" />
+    <meta property="og:url" content="https://thal-bm3.pages.dev/posts/opensuse/" />
     <meta
       property="og:type"
       content="article"
@@ -38,8 +38,8 @@
       
     <link
       rel="stylesheet"
-      href="/css/main.min.6014de5d52342a0b1e4041ec5efa55430ad3c47dd6ee76dd0d389cd54475e4ab.css"
-      integrity="sha256-YBTeXVI0KgseQEHsXvpVQwrTxH3W7nbdDTic1UR15Ks="
+      href="/css/main.min.4bf044d5b91108164b9683e885a5933c9fa6df5ebcc8a0858f62893a1189ffaf.css"
+      integrity="sha256-S/BE1bkRCBZLloPohaWTPJ&#43;m3168yKCFj2KJOhGJ/68="
       crossorigin="anonymous"
     />
     
@@ -54,6 +54,15 @@
       crossorigin="anonymous"
       defer
     ></script>
+
+        
+    <script
+      src="/js/code-copy.min.d1c7b72f006fd16bbc67f8dc72ee0d4c4c41965ef2e289afaf875fe67d7ce721.js"
+      integrity="sha256-0ce3LwBv0Wu8Z/jccu4NTExBll7y4omvr4df5n185yE="
+      crossorigin="anonymous"
+      defer
+    ></script>
+     
   </head>
 
   <body>
@@ -67,6 +76,8 @@
     <a href="/">Home</a>
     
     <a href="/posts/">Posts</a>
+    
+    <a href="/projects/">Projects</a>
     
     <a href="/profile/">Profile</a>
     
@@ -90,17 +101,69 @@
 
 
     <main>
-<article>
+<article id="article">
   <h1>openSUSE: A Practical Guide</h1>
 
     
-
   <time class="post-date" datetime="2026-12-02">
     December 2, 2026
   </time>
+   
+  <aside class="article-toc" aria-label="Table of contents">
+    <details open>
+      <summary>On this page</summary>
+      <nav id="TableOfContents">
+  <ul>
+    <li><a href="#installation">Installation</a></li>
+    <li><a href="#post-install-tools">Post-Install Tools</a></li>
+    <li><a href="#gpu-drivers">GPU Drivers</a>
+      <ul>
+        <li><a href="#amd">AMD</a></li>
+        <li><a href="#intel">Intel</a></li>
+        <li><a href="#nvidia">NVIDIA</a></li>
+      </ul>
+    </li>
+    <li><a href="#debloating">Debloating</a>
+      <ul>
+        <li><a href="#remove-individual-apps">Remove individual apps</a></li>
+      </ul>
+    </li>
+  </ul>
+
+  <ul>
+    <li>
+      <ul>
+        <li><a href="#remove-an-entire-pattern-eg-games">Remove an entire pattern (e.g. games)</a></li>
+        <li><a href="#prevent-re-installation-on-update">Prevent re-installation on update</a></li>
+        <li><a href="#remove-flatpak">Remove Flatpak</a></li>
+        <li><a href="#remove-orphaned-packages">Remove orphaned packages</a></li>
+      </ul>
+    </li>
+  </ul>
+
+  <ul>
+    <li>
+      <ul>
+        <li><a href="#remove-yast-optional">Remove YaST (optional)</a></li>
+      </ul>
+    </li>
+    <li><a href="#updates">Updates</a>
+      <ul>
+        <li><a href="#tumbleweed">Tumbleweed</a></li>
+        <li><a href="#leap">Leap</a></li>
+        <li><a href="#rollback-tumbleweed-with-snapper">Rollback (Tumbleweed with Snapper)</a></li>
+      </ul>
+    </li>
+    <li><a href="#advantages">Advantages</a></li>
+    <li><a href="#disadvantages">Disadvantages</a></li>
+    <li><a href="#which-one-to-pick">Which One to Pick</a></li>
+  </ul>
+</nav>
+    </details>
+  </aside>
   
 
-  <div><p>openSUSE is a Linux distribution family with two main editions: <strong>Leap</strong> (fixed release, tracks SUSE Linux Enterprise) and <strong>Tumbleweed</strong> (rolling release, gated by openQA automated testing). Both use RPM packages, the <code>zypper</code> package manager, and Btrfs with Snapper snapshots by default.</p>
+  <div class="article-content"><p>openSUSE is a Linux distribution family with two main editions: <strong>Leap</strong> (fixed release, tracks SUSE Linux Enterprise) and <strong>Tumbleweed</strong> (rolling release, gated by openQA automated testing). Both use RPM packages, the <code>zypper</code> package manager, and Btrfs with Snapper snapshots by default.</p>
 <table>
 <thead>
 <tr>

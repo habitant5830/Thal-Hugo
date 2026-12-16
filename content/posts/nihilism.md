@@ -3,6 +3,7 @@ title = "Nihilism and Modern Society"
 date = 2026-12-10
 categories = ["Philosophy & Psychology"]
 tags = ["PHILOSOPHY"]
+aliases = ["/posts/nihilism.html"]
 +++
 
 Life does not come with an instruction manual. There is no universally agreed purpose, no guaranteed destination, and no explanation for why any individual is brought into existence.

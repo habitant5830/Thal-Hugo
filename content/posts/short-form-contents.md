@@ -3,6 +3,7 @@ title = "Short-Form Content and Attention"
 date = 2026-12-08
 categories = ["Digital Wellbeing"]
 tags = ["DIGITAL WELLBEING"]
+aliases = ["/posts/short-form-contents.html"]
 +++
 
 Short-form video has become a standard feature of modern social media. TikTok popularized the vertical, continuously scrolling video feed, and other platforms subsequently introduced similar experiences: Instagram Reels, YouTube Shorts, and short-form video feeds on other social networks.

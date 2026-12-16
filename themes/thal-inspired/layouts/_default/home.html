@@ -1,7 +1,22 @@
 {{ define "main" }}
-  {{ .Content }}
-  {{ range site.RegularPages }}
-    <h2><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2>
-    {{ .Summary }}
-  {{ end }}
+
+<section class="home-greeting">
+  <div class="analogue-clock" id="analogueClock">
+    <div id="clockFace"></div>
+  </div>
+
+  <p id="homeGreeting"></p>
+</section>
+
+<div class="searchbox-wrapper">
+  <input
+    type="text"
+    id="searchBox"
+    placeholder="Search Anything..."
+    aria-label="Search all posts"
+  />
+</div>
+
+<div id="searchResults"></div>
+
 {{ end }}

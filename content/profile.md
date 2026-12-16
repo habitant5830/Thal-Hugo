@@ -1,6 +1,7 @@
----
-title: "Profile"
----
++++
+title = "Profile"
+layout = "profile"
++++
 
 A static site. No ads, no tracking, no
 analytics, no affiliate links. Source is public. Verify it.

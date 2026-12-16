@@ -3,6 +3,7 @@ title = "Browser Fingerprinting: How Websites Recognise Your Browser"
 date = 2026-12-04
 categories = ["Privacy & Security"]
 tags = ["PRIVACY"]
+aliases = ["/posts/browser-fingerprinting.html"]
 +++
 
 Websites do not need cookies or account logins to distinguish one browser from another. A combination of browser settings, device characteristics, and rendering behaviour can create a recognisable pattern known as a **browser fingerprint**.

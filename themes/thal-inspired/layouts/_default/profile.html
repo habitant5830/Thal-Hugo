@@ -1,0 +1,20 @@
+{{ define "main" }}
+<section class="profile-page">
+  <div class="profile">
+    <img
+      src="/images/profile-logo.png"
+      alt="Profile logo"
+      class="profile-logo"
+    />
+  </div>
+
+  <div class="intro">
+    <p><code>whoami</code> → <code>null</code></p>
+  </div>
+
+  <section class="profile-section">
+    <h2>About</h2>
+    {{ .Content }}
+  </section>
+</section>
+{{ end }}

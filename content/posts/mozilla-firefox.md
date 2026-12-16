@@ -3,6 +3,7 @@ title = "Firefox: Product Direction, User Control, and What Still Matters"
 date = 2026-12-05
 categories = ["Browsers & Software"]
 tags = ["REVIEW"]
+aliases = ["/posts/mozilla-firefox.html"]
 +++
 
 Firefox occupies an unusual position in the modern browser ecosystem. It is one of the few major browsers built around an independent engine rather than Chromium, making it important for browser competition and the long-term diversity of the web. On Linux, it is also a capable daily-use browser with strong platform integration and extensive customization options.

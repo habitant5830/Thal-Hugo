@@ -3,6 +3,7 @@ title = "Encryption on the Modern Web: How It Works and What It Protects"
 date = 2026-12-04
 categories = ["Privacy & Security"]
 tags = ["SECURITY"]
+aliases = ["/posts/encryption.html"]
 +++
 
 Encryption is part of ordinary internet communication. Websites use it to protect connections, messaging applications use it to secure conversations, and operating systems use it to protect stored data. Despite its widespread use, encryption is often confused with anonymity, privacy, and general cybersecurity.

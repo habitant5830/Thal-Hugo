@@ -3,6 +3,7 @@ title = "Void Linux Installation and Configuration"
 date = 2026-12-15
 categories = ["Linux & Systems"]
 tags = ["VOID"]
+aliases = ["/posts/void-installation.html"]
 +++
 
 This guide assumes the **glibc** ISO and a USB drive of at least 4 GB. Back up important data before changing partitions or installing an operating system. Package availability can vary; check XBPS if a package cannot be found.

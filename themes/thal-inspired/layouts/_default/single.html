@@ -1,15 +1,21 @@
 {{ define "main" }}
-<article>
+<article id="article">
   <h1>{{ .Title }}</h1>
 
   {{ with .Date }} {{ $dateMachine := .Format "2006-01-02" }} {{ $dateHuman :=
   .Format "January 2, 2006" }}
-
   <time class="post-date" datetime="{{ $dateMachine }}">
     {{ $dateHuman }}
   </time>
+  {{ end }} {{ with $.TableOfContents }}
+  <aside class="article-toc" aria-label="Table of contents">
+    <details open>
+      <summary>On this page</summary>
+      {{ . }}
+    </details>
+  </aside>
   {{ end }}
 
-  <div>{{ .Content }}</div>
+  <div class="article-content">{{ .Content }}</div>
 </article>
 {{ end }}

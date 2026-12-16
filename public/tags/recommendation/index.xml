@@ -1,3 +1,19 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>RECOMMENDATION on Thal</title><link>https://thal-bm3.pages.dev/tags/recommendation/</link><description>Recent content in RECOMMENDATION on Thal</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://thal-bm3.pages.dev/tags/recommendation/index.xml" rel="self" type="application/rss+xml"/><item><title>Firefox Add-ons: Privacy and Customization</title><link>https://thal-bm3.pages.dev/posts/firefox-addons/</link><pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate><guid>https://thal-bm3.pages.dev/posts/firefox-addons/</guid><description>Firefox provides a flexible browsing environment with support for extensions, custom settings, and user-controlled privacy features. Its default configuration is sufficient for ordinary browsing, but extensions can provide additional control over content, functionality, and accessibility.
-The following selection covers content blocking, website customization, accessibility, and browser utilities. These extensions serve different purposes; installing all of them is neither necessary nor recommended.
-Content Blocking uBlock Origin uBlock Origin is a free and open-source content blocker that filters network requests and cosmetic page elements.</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>RECOMMENDATION on Thal</title>
+    <link>https://thal-bm3.pages.dev/tags/recommendation/</link>
+    <description>Recent content in RECOMMENDATION on Thal</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://thal-bm3.pages.dev/tags/recommendation/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Firefox Add-ons: Privacy and Customization</title>
+      <link>https://thal-bm3.pages.dev/posts/firefox-addons/</link>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://thal-bm3.pages.dev/posts/firefox-addons/</guid>
+      <description>Firefox provides a flexible browsing environment with support for extensions, custom settings, and user-controlled privacy features. Its default configuration is sufficient for ordinary browsing, but extensions can provide additional control over content, functionality, and accessibility.&#xA;The following selection covers content blocking, website customization, accessibility, and browser utilities. These extensions serve different purposes; installing all of them is neither necessary nor recommended.&#xA;Content Blocking uBlock Origin uBlock Origin is a free and open-source content blocker that filters network requests and cosmetic page elements.</description>
+    </item>
+  </channel>
+</rss>

@@ -3,6 +3,7 @@ title = "The Commercialisation of Philosophy: When Wisdom Becomes a Product"
 date = 2026-12-13
 categories = ["Philosophy & Psychology"]
 tags = ["PHILOSOPHY"]
+aliases = ["/posts/commercialisation-philosophy.html"]
 +++
 
 Philosophy has traditionally been concerned with examining existence, questioning established beliefs, understanding human behaviour, and confronting uncomfortable aspects of reality. It does not necessarily promise happiness, success, confidence, or a better version of oneself. Sometimes, philosophical inquiry does the opposite: it unsettles assumptions, exposes contradictions, and leaves questions unanswered. Yet philosophy has increasingly become part of the online self-improvement industry, where the ideas of influential thinkers are packaged into motivational videos, simplified narratives, and commercially attractive lessons.

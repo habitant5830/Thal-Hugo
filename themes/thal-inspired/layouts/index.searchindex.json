@@ -1,0 +1,11 @@
+{{- $posts := where site.RegularPages "Section" "posts" -}}
+[
+  {{- range $index, $post := $posts -}}
+    {{- if $index }},{{ end }}
+    {
+      "title": {{ $post.Title | jsonify }},
+      "summary": {{ $post.Summary | plainify | jsonify }},
+      "url": {{ $post.RelPermalink | jsonify }}
+    }
+  {{- end -}}
+]

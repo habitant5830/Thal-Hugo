@@ -1,4 +1,33 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Philosophy &amp; Psychology on Thal</title><link>https://thal-bm3.pages.dev/categories/philosophy--psychology/</link><description>Recent content in Philosophy &amp; Psychology on Thal</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Sun, 13 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://thal-bm3.pages.dev/categories/philosophy--psychology/index.xml" rel="self" type="application/rss+xml"/><item><title>The Commercialisation of Philosophy: When Wisdom Becomes a Product</title><link>https://thal-bm3.pages.dev/posts/commercialisation-philosophy/</link><pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate><guid>https://thal-bm3.pages.dev/posts/commercialisation-philosophy/</guid><description>Philosophy has traditionally been concerned with examining existence, questioning established beliefs, understanding human behaviour, and confronting uncomfortable aspects of reality. It does not necessarily promise happiness, success, confidence, or a better version of oneself. Sometimes, philosophical inquiry does the opposite: it unsettles assumptions, exposes contradictions, and leaves questions unanswered. Yet philosophy has increasingly become part of the online self-improvement industry, where the ideas of influential thinkers are packaged into motivational videos, simplified narratives, and commercially attractive lessons.</description></item><item><title>Nihilism and Modern Society</title><link>https://thal-bm3.pages.dev/posts/nihilism/</link><pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate><guid>https://thal-bm3.pages.dev/posts/nihilism/</guid><description>Life does not come with an instruction manual. There is no universally agreed purpose, no guaranteed destination, and no explanation for why any individual is brought into existence.
-Yet society provides a sequence of expectations: study, work, earn, consume, reproduce, maintain relationships, accumulate possessions, and eventually die.
-People are encouraged to follow this sequence as though it were a natural law. Questioning it can make a person appear ungrateful, irresponsible, or disconnected from reality.</description></item><item><title>Trauma: Its Effects, Misconceptions, and Recovery</title><link>https://thal-bm3.pages.dev/posts/trauma/</link><pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate><guid>https://thal-bm3.pages.dev/posts/trauma/</guid><description>Trauma is frequently discussed in modern conversations about mental health. The term appears in discussions about relationships, childhood experiences, anxiety, depression, and everyday difficulties. However, it is often used so broadly that its meaning becomes unclear.
-Painful experiences can affect people deeply, but not every distressing event produces psychological trauma, and not every person responds to the same experience in the same way. Understanding this distinction matters. Otherwise, ordinary emotional difficulties can be mistaken for clinical conditions, while serious trauma-related symptoms can be dismissed as overthinking or weakness.</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Philosophy &amp; Psychology on Thal</title>
+    <link>https://thal-bm3.pages.dev/categories/philosophy--psychology/</link>
+    <description>Recent content in Philosophy &amp; Psychology on Thal</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 13 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://thal-bm3.pages.dev/categories/philosophy--psychology/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Commercialisation of Philosophy: When Wisdom Becomes a Product</title>
+      <link>https://thal-bm3.pages.dev/posts/commercialisation-philosophy/</link>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://thal-bm3.pages.dev/posts/commercialisation-philosophy/</guid>
+      <description>Philosophy has traditionally been concerned with examining existence, questioning established beliefs, understanding human behaviour, and confronting uncomfortable aspects of reality. It does not necessarily promise happiness, success, confidence, or a better version of oneself. Sometimes, philosophical inquiry does the opposite: it unsettles assumptions, exposes contradictions, and leaves questions unanswered. Yet philosophy has increasingly become part of the online self-improvement industry, where the ideas of influential thinkers are packaged into motivational videos, simplified narratives, and commercially attractive lessons.</description>
+    </item>
+    <item>
+      <title>Nihilism and Modern Society</title>
+      <link>https://thal-bm3.pages.dev/posts/nihilism/</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://thal-bm3.pages.dev/posts/nihilism/</guid>
+      <description>Life does not come with an instruction manual. There is no universally agreed purpose, no guaranteed destination, and no explanation for why any individual is brought into existence.&#xA;Yet society provides a sequence of expectations: study, work, earn, consume, reproduce, maintain relationships, accumulate possessions, and eventually die.&#xA;People are encouraged to follow this sequence as though it were a natural law. Questioning it can make a person appear ungrateful, irresponsible, or disconnected from reality.</description>
+    </item>
+    <item>
+      <title>Trauma: Its Effects, Misconceptions, and Recovery</title>
+      <link>https://thal-bm3.pages.dev/posts/trauma/</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://thal-bm3.pages.dev/posts/trauma/</guid>
+      <description>Trauma is frequently discussed in modern conversations about mental health. The term appears in discussions about relationships, childhood experiences, anxiety, depression, and everyday difficulties. However, it is often used so broadly that its meaning becomes unclear.&#xA;Painful experiences can affect people deeply, but not every distressing event produces psychological trauma, and not every person responds to the same experience in the same way. Understanding this distinction matters. Otherwise, ordinary emotional difficulties can be mistaken for clinical conditions, while serious trauma-related symptoms can be dismissed as overthinking or weakness.</description>
+    </item>
+  </channel>
+</rss>

@@ -3,6 +3,7 @@ title = "Google Chrome and Browser Market Power"
 date = 2026-12-06
 categories = ["Browsers & Software"]
 tags = ["ANALYSIS"]
+aliases = ["/posts/google-chrome.html"]
 +++
 
 Google Chrome dominates the browser market. Its performance, compatibility, simplicity, and integration with Google services have made it the default browsing environment for a substantial portion of internet users.

@@ -3,6 +3,7 @@ title = "Firefox Add-ons: Privacy and Customization"
 date = 2026-12-05
 categories = ["Privacy & Security"]
 tags = ["RECOMMENDATION"]
+aliases = ["/posts/firefox-addons.html"]
 +++
 
 Firefox provides a flexible browsing environment with support for extensions, custom settings, and user-controlled privacy features. Its default configuration is sufficient for ordinary browsing, but extensions can provide additional control over content, functionality, and accessibility.

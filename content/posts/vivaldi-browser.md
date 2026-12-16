@@ -3,6 +3,7 @@ title = "Vivaldi on Linux: Customization, Privacy, and Extension Limitations"
 date = 2026-12-10
 categories = ["Browsers & Software"]
 tags = ["REVIEW"]
+aliases = ["/posts/vivaldi-browser.html"]
 +++
 
 Vivaldi is a Chromium-based browser known for its extensive customization options, built-in productivity tools, and configurable interface. Unlike browsers that prioritise a minimal experience, Vivaldi offers a large number of controls directly within the browser.

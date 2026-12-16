@@ -3,19 +3,25 @@
 
 {{ .Content }}
 
-<ul>
+<div id="postsGrid">
   {{ range .Pages }}
-  <li>
-    <a href="{{ .RelPermalink }}"> {{ .LinkTitle }} </a>
-
+  <article class="grid-items">
+    <h2>
+      <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
+    </h2>
     {{ with .Date }} {{ $dateMachine := .Format "2006-01-02" }} {{ $dateHuman :=
     .Format "January 2, 2006" }}
-
-    <time class="post-list-date" datetime="{{ $dateMachine }}">
+    <time class="post-date" datetime="{{ $dateMachine }}">
       {{ $dateHuman }}
     </time>
+    {{ end }} {{ with .Description }}
+    <p>{{ . }}</p>
+    {{ else }}
+    <p>{{ .Summary }}</p>
     {{ end }}
-  </li>
+
+    <a href="{{ .RelPermalink }}">Read more →</a>
+  </article>
   {{ end }}
-</ul>
+</div>
 {{ end }}

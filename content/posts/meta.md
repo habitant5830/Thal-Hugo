@@ -3,6 +3,7 @@ title = "Meta Products and Privacy"
 date = 2026-12-07
 categories = ["Privacy & Security"]
 tags = ["PRIVACY"]
+aliases = ["/posts/meta.html"]
 +++
 
 Facebook, Instagram, WhatsApp, and Threads are part of the daily communication infrastructure used by billions of people. They provide messaging, entertainment, social interaction, and access to information. Their convenience, however, exists alongside a business model built around collecting information, personalising services, and selling advertising.

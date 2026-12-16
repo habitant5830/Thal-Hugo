@@ -3,6 +3,7 @@ title = "Location Data: Surveillance, Profiling, and Privacy"
 date = 2026-12-07
 categories = ["Privacy & Security"]
 tags = ["PRIVACY"]
+aliases = ["/posts/location-data.html"]
 +++
 
 A location record can reveal much more than the place where a person was standing. When collected over time and combined with other information, it can expose daily routines, workplaces, relationships, interests, and visits to sensitive locations.

@@ -3,6 +3,7 @@ title = "The Life Nobody Asked Me Whether I Wanted"
 date = 2026-12-11
 categories = ["Personal"]
 tags = ["PHILOSOPHY"]
+aliases = ["/posts/disturbing-life.html"]
 +++
 
 ## The Life Nobody Asked Me Whether I Wanted

@@ -1,4 +1,19 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>VOID on Thal</title><link>https://thal-bm3.pages.dev/tags/void/</link><description>Recent content in VOID on Thal</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://thal-bm3.pages.dev/tags/void/index.xml" rel="self" type="application/rss+xml"/><item><title>Void Linux Installation and Configuration</title><link>https://thal-bm3.pages.dev/posts/void-installation/</link><pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate><guid>https://thal-bm3.pages.dev/posts/void-installation/</guid><description>This guide assumes the glibc ISO and a USB drive of at least 4 GB. Back up important data before changing partitions or installing an operating system. Package availability can vary; check XBPS if a package cannot be found.
-Install Void Linux Boot from the installation USB and log in to the live environment.
-Start the installer:
-void-installer Set the keyboard layout, network, mirror, hostname, locale, timezone, root password, and user account in the installer.</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>VOID on Thal</title>
+    <link>https://thal-bm3.pages.dev/tags/void/</link>
+    <description>Recent content in VOID on Thal</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://thal-bm3.pages.dev/tags/void/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Void Linux Installation and Configuration</title>
+      <link>https://thal-bm3.pages.dev/posts/void-installation/</link>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://thal-bm3.pages.dev/posts/void-installation/</guid>
+      <description>This guide assumes the glibc ISO and a USB drive of at least 4 GB. Back up important data before changing partitions or installing an operating system. Package availability can vary; check XBPS if a package cannot be found.&#xA;Install Void Linux Boot from the installation USB and log in to the live environment.&#xA;Start the installer:&#xA;void-installer Set the keyboard layout, network, mirror, hostname, locale, timezone, root password, and user account in the installer.</description>
+    </item>
+  </channel>
+</rss>

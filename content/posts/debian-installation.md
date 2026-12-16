@@ -3,6 +3,7 @@ title = "Debian Post Install Guide for Modern Hardware"
 date = 2026-12-11
 categories = ["Linux & Systems"]
 tags = ["DEBIAN"]
+aliases = ["/posts/debian-installation.html"]
 +++
 
 Debian is a well-known rock-solid Linux distribution. Because of its stability over many rolling and semi-rolling linux distributions, many LTS-based Linux distributions like Ubuntu, Tails, Kali Linux, etc. chose Debian as a base.

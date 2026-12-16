@@ -3,6 +3,7 @@ title = "DNS"
 date = 2026-12-03
 categories = ["Web & Networks"]
 tags = ["NETWORK"]
+aliases = ["/posts/dns.html"]
 +++
 
 Domain Name System (DNS) is one of the fundamental services behind internet communication. It allows applications to locate network services using human-readable domain names rather than requiring users to remember IP addresses.

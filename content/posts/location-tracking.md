@@ -3,6 +3,7 @@ title = "How Mobile Phones Reveal Your Location"
 date = 2026-12-06
 categories = ["Privacy & Security"]
 tags = ["PRIVACY"]
+aliases = ["/posts/location-tracking.html"]
 +++
 
 Disabling GPS, using a VPN, or installing privacy-focused applications can reduce certain forms of tracking. However, none of these measures prevents every system from determining or estimating a phone's physical location.

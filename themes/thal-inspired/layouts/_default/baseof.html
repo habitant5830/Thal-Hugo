@@ -64,6 +64,35 @@
       crossorigin="anonymous"
       defer
     ></script>
+
+    {{ if eq .Layout "projects" }} {{ with resources.Get "js/projects.js" }} {{
+    $projects := . | minify | fingerprint }}
+    <script
+      src="{{ $projects.RelPermalink }}"
+      integrity="{{ $projects.Data.Integrity }}"
+      crossorigin="anonymous"
+      defer
+    ></script>
+    {{ end }} {{ end }} {{ if .IsHome }} {{ $scripts := slice (resources.Get
+    "js/clock.js") (resources.Get "js/index-swap-text.js") (resources.Get
+    "js/searchbox.js") }} {{ $bundle := $scripts | resources.Concat "js/home.js"
+    | minify | fingerprint }}
+
+    <script
+      src="{{ $bundle.RelPermalink }}"
+      integrity="{{ $bundle.Data.Integrity }}"
+      crossorigin="anonymous"
+      defer
+    ></script>
+    {{ end }} {{ if eq .Section "posts" }} {{ with resources.Get
+    "js/code-copy.js" }} {{ $codeCopy := . | minify | fingerprint }}
+    <script
+      src="{{ $codeCopy.RelPermalink }}"
+      integrity="{{ $codeCopy.Data.Integrity }}"
+      crossorigin="anonymous"
+      defer
+    ></script>
+    {{ end }} {{ end }}
   </head>
 
   <body>

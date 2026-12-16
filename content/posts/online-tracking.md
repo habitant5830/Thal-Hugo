@@ -3,6 +3,7 @@ title = "Online Tracking Explained"
 date = 2026-12-08
 categories = ["Privacy & Security"]
 tags = ["PRIVACY"]
+aliases = ["/posts/online-tracking.html"]
 +++
 
 Online tracking is no longer limited to cookies. Websites and embedded services can use browser storage, tracking redirects, URL parameters, network information, and browser characteristics to recognise returning visitors and connect activity across different websites.

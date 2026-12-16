@@ -3,6 +3,7 @@ title = "openSUSE: A Practical Guide"
 date = 2026-12-02
 categories = ["Linux & Systems"]
 tags = ["REVIEW"]
+aliases = ["/posts/opensuse.html"]
 +++
 
 openSUSE is a Linux distribution family with two main editions: **Leap** (fixed release, tracks SUSE Linux Enterprise) and **Tumbleweed** (rolling release, gated by openQA automated testing). Both use RPM packages, the `zypper` package manager, and Btrfs with Snapper snapshots by default.

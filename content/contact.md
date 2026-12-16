@@ -1,10 +1,8 @@
----
-title: "Contact"
----
-
-## Let's Connect
-
-Whether you want to get in touch, explore my work, or join a conversation, you're always welcome here.
++++
+title = "Contact"
+description = "Get in touch with Thal."
+layout = "contact"
++++
 
 ## Get in Touch
 
@@ -17,14 +15,14 @@ Have a question, an idea, or something to share? Feel free to reach out.
 
 Find your people, exchange ideas, share discoveries, and take part in the conversations.
 
-### Lemmy
+### Lemmy — Thal Linux | Kerala
 
-A community for Kerala Linux users and enthusiasts. Share knowledge, discuss Linux, and connect with others.
+The Thal Linux community on Lemmy, for Kerala Linux users and enthusiasts to share knowledge and discuss Linux.
 
 [Join the Community](https://lemmy.ca/c/keralalinux)
 
-### Mastodon
+### Mastodon — Thal Linux
 
-Follow along, share your thoughts, and join conversations on the fediverse.
+24/7 Linux news broadcasting. Automated updates from the world of Linux, delivered to your Mastodon feed — without noise, clutter, or interruptions.
 
 [Follow on Mastodon](https://mastodon.social/@ominous8584)

@@ -3,6 +3,7 @@ title = "Why Modern Web is So Heavy?"
 date = 2026-12-03
 categories = ["Web & Networks"]
 tags = ["ENSHITTIFICATION"]
+aliases = ["/posts/bloated-web.html"]
 +++
 
 Modern websites have become increasingly resource-heavy, even when their actual purpose is relatively simple. This is particularly noticeable on older computers and devices with limited RAM. A simple browsing session can consume substantial memory, cause slow response times, and sometimes freeze the entire browser.

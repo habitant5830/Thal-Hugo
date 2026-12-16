@@ -1,1 +1,110 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Tags on Thal</title><link>https://thal-bm3.pages.dev/tags/</link><description>Recent content in Tags on Thal</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://thal-bm3.pages.dev/tags/index.xml" rel="self" type="application/rss+xml"/><item><title>CINEMA</title><link>https://thal-bm3.pages.dev/tags/cinema/</link><pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate><guid>https://thal-bm3.pages.dev/tags/cinema/</guid><description/></item><item><title>VOID</title><link>https://thal-bm3.pages.dev/tags/void/</link><pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate><guid>https://thal-bm3.pages.dev/tags/void/</guid><description/></item><item><title>OPINION</title><link>https://thal-bm3.pages.dev/tags/opinion/</link><pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate><guid>https://thal-bm3.pages.dev/tags/opinion/</guid><description/></item><item><title>PHILOSOPHY</title><link>https://thal-bm3.pages.dev/tags/philosophy/</link><pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate><guid>https://thal-bm3.pages.dev/tags/philosophy/</guid><description/></item><item><title>DEBIAN</title><link>https://thal-bm3.pages.dev/tags/debian/</link><pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate><guid>https://thal-bm3.pages.dev/tags/debian/</guid><description/></item><item><title>REVIEW</title><link>https://thal-bm3.pages.dev/tags/review/</link><pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate><guid>https://thal-bm3.pages.dev/tags/review/</guid><description/></item><item><title>DIGITAL WELLBEING</title><link>https://thal-bm3.pages.dev/tags/digital-wellbeing/</link><pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate><guid>https://thal-bm3.pages.dev/tags/digital-wellbeing/</guid><description/></item><item><title>PSYCHOLOGY</title><link>https://thal-bm3.pages.dev/tags/psychology/</link><pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate><guid>https://thal-bm3.pages.dev/tags/psychology/</guid><description/></item><item><title>PRIVACY</title><link>https://thal-bm3.pages.dev/tags/privacy/</link><pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate><guid>https://thal-bm3.pages.dev/tags/privacy/</guid><description/></item><item><title>ANALYSIS</title><link>https://thal-bm3.pages.dev/tags/analysis/</link><pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate><guid>https://thal-bm3.pages.dev/tags/analysis/</guid><description/></item><item><title>RECOMMENDATION</title><link>https://thal-bm3.pages.dev/tags/recommendation/</link><pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate><guid>https://thal-bm3.pages.dev/tags/recommendation/</guid><description/></item><item><title>SECURITY</title><link>https://thal-bm3.pages.dev/tags/security/</link><pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate><guid>https://thal-bm3.pages.dev/tags/security/</guid><description/></item><item><title>ENSHITTIFICATION</title><link>https://thal-bm3.pages.dev/tags/enshittification/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://thal-bm3.pages.dev/tags/enshittification/</guid><description/></item><item><title>NETWORK</title><link>https://thal-bm3.pages.dev/tags/network/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://thal-bm3.pages.dev/tags/network/</guid><description/></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Tags on Thal</title>
+    <link>https://thal-bm3.pages.dev/tags/</link>
+    <description>Recent content in Tags on Thal</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://thal-bm3.pages.dev/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>CINEMA</title>
+      <link>https://thal-bm3.pages.dev/tags/cinema/</link>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://thal-bm3.pages.dev/tags/cinema/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>VOID</title>
+      <link>https://thal-bm3.pages.dev/tags/void/</link>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://thal-bm3.pages.dev/tags/void/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>OPINION</title>
+      <link>https://thal-bm3.pages.dev/tags/opinion/</link>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://thal-bm3.pages.dev/tags/opinion/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>PHILOSOPHY</title>
+      <link>https://thal-bm3.pages.dev/tags/philosophy/</link>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://thal-bm3.pages.dev/tags/philosophy/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>DEBIAN</title>
+      <link>https://thal-bm3.pages.dev/tags/debian/</link>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://thal-bm3.pages.dev/tags/debian/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>REVIEW</title>
+      <link>https://thal-bm3.pages.dev/tags/review/</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://thal-bm3.pages.dev/tags/review/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>DIGITAL WELLBEING</title>
+      <link>https://thal-bm3.pages.dev/tags/digital-wellbeing/</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://thal-bm3.pages.dev/tags/digital-wellbeing/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>PSYCHOLOGY</title>
+      <link>https://thal-bm3.pages.dev/tags/psychology/</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://thal-bm3.pages.dev/tags/psychology/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>PRIVACY</title>
+      <link>https://thal-bm3.pages.dev/tags/privacy/</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://thal-bm3.pages.dev/tags/privacy/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>ANALYSIS</title>
+      <link>https://thal-bm3.pages.dev/tags/analysis/</link>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://thal-bm3.pages.dev/tags/analysis/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>RECOMMENDATION</title>
+      <link>https://thal-bm3.pages.dev/tags/recommendation/</link>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://thal-bm3.pages.dev/tags/recommendation/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>SECURITY</title>
+      <link>https://thal-bm3.pages.dev/tags/security/</link>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://thal-bm3.pages.dev/tags/security/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>ENSHITTIFICATION</title>
+      <link>https://thal-bm3.pages.dev/tags/enshittification/</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://thal-bm3.pages.dev/tags/enshittification/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>NETWORK</title>
+      <link>https://thal-bm3.pages.dev/tags/network/</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://thal-bm3.pages.dev/tags/network/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>
