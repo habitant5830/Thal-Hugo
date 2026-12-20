@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://thal-bm3.pages.dev/sitemap.xml
