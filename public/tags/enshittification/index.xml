@@ -1,2 +1,19 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>ENSHITTIFICATION on Thal</title><link>https://thal-bm3.pages.dev/tags/enshittification/</link><description>Recent content in ENSHITTIFICATION on Thal</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://thal-bm3.pages.dev/tags/enshittification/index.xml" rel="self" type="application/rss+xml"/><item><title>Why Modern Web is So Heavy?</title><link>https://thal-bm3.pages.dev/posts/bloated-web/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://thal-bm3.pages.dev/posts/bloated-web/</guid><description>Modern websites have become increasingly resource-heavy, even when their actual purpose is relatively simple. This is particularly noticeable on older computers and devices with limited RAM. A simple browsing session can consume substantial memory, cause slow response times, and sometimes freeze the entire browser.
-These problems are often blamed on the browser, processor, available memory, or network connection. However, the way websites are built is another major factor. Excessive JavaScript, third-party services, oversized media, and unnecessary background processes can make even a simple website demanding to load and operate.</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ENSHITTIFICATION on Thal</title>
+    <link>http://localhost:1313/tags/enshittification/</link>
+    <description>Recent content in ENSHITTIFICATION on Thal</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/enshittification/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Why Modern Web is So Heavy?</title>
+      <link>http://localhost:1313/posts/bloated-web/</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/bloated-web/</guid>
+      <description>Modern websites have become increasingly resource-heavy, even when their actual purpose is relatively simple. This is particularly noticeable on older computers and devices with limited RAM. A simple browsing session can consume substantial memory, cause slow response times, and sometimes freeze the entire browser.&#xA;These problems are often blamed on the browser, processor, available memory, or network connection. However, the way websites are built is another major factor. Excessive JavaScript, third-party services, oversized media, and unnecessary background processes can make even a simple website demanding to load and operate.</description>
+    </item>
+  </channel>
+</rss>

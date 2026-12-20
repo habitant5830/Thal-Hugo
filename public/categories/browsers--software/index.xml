@@ -1,5 +1,33 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Browsers &amp; Software on Thal</title><link>https://thal-bm3.pages.dev/categories/browsers--software/</link><description>Recent content in Browsers &amp; Software on Thal</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://thal-bm3.pages.dev/categories/browsers--software/index.xml" rel="self" type="application/rss+xml"/><item><title>Vivaldi on Linux: Customization, Privacy, and Extension Limitations</title><link>https://thal-bm3.pages.dev/posts/vivaldi-browser/</link><pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate><guid>https://thal-bm3.pages.dev/posts/vivaldi-browser/</guid><description>Vivaldi is a Chromium-based browser known for its extensive customization options, built-in productivity tools, and configurable interface. Unlike browsers that prioritise a minimal experience, Vivaldi offers a large number of controls directly within the browser.
-I tested Vivaldi on Linux to evaluate its installation, customization, synchronization, built-in content blocking, and compatibility with browser extensions. The experience revealed several strengths, along with limitations that matter to users who depend on a particular privacy and extension setup.</description></item><item><title>Google Chrome and Browser Market Power</title><link>https://thal-bm3.pages.dev/posts/google-chrome/</link><pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate><guid>https://thal-bm3.pages.dev/posts/google-chrome/</guid><description>Google Chrome dominates the browser market. Its performance, compatibility, simplicity, and integration with Google services have made it the default browsing environment for a substantial portion of internet users.
-However, Chrome occupies an unusual position in the technology industry. Its parent company operates one of the world&amp;rsquo;s largest advertising businesses, while the browser itself provides access to websites, search services, and other products within that ecosystem.
-This relationship raises questions about data collection, browser independence, advertising infrastructure, and the extent of control users have over their browsing environment.</description></item><item><title>Firefox: Product Direction, User Control, and What Still Matters</title><link>https://thal-bm3.pages.dev/posts/mozilla-firefox/</link><pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate><guid>https://thal-bm3.pages.dev/posts/mozilla-firefox/</guid><description>Firefox occupies an unusual position in the modern browser ecosystem. It is one of the few major browsers built around an independent engine rather than Chromium, making it important for browser competition and the long-term diversity of the web. On Linux, it is also a capable daily-use browser with strong platform integration and extensive customization options.
-However, Firefox&amp;rsquo;s technical strengths do not make every decision made by Mozilla equally convincing. Over time, the browser has gained additional interface elements, sponsored content, AI-powered features, and other services that raise questions about its direction.</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Browsers &amp; Software on Thal</title>
+    <link>http://localhost:1313/categories/browsers--software/</link>
+    <description>Recent content in Browsers &amp; Software on Thal</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/categories/browsers--software/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Vivaldi on Linux: Customization, Privacy, and Extension Limitations</title>
+      <link>http://localhost:1313/posts/vivaldi-browser/</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/vivaldi-browser/</guid>
+      <description>Vivaldi is a Chromium-based browser known for its extensive customization options, built-in productivity tools, and configurable interface. Unlike browsers that prioritise a minimal experience, Vivaldi offers a large number of controls directly within the browser.&#xA;I tested Vivaldi on Linux to evaluate its installation, customization, synchronization, built-in content blocking, and compatibility with browser extensions. The experience revealed several strengths, along with limitations that matter to users who depend on a particular privacy and extension setup.</description>
+    </item>
+    <item>
+      <title>Google Chrome and Browser Market Power</title>
+      <link>http://localhost:1313/posts/google-chrome/</link>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/google-chrome/</guid>
+      <description>Google Chrome dominates the browser market. Its performance, compatibility, simplicity, and integration with Google services have made it the default browsing environment for a substantial portion of internet users.&#xA;However, Chrome occupies an unusual position in the technology industry. Its parent company operates one of the world&amp;rsquo;s largest advertising businesses, while the browser itself provides access to websites, search services, and other products within that ecosystem.&#xA;This relationship raises questions about data collection, browser independence, advertising infrastructure, and the extent of control users have over their browsing environment.</description>
+    </item>
+    <item>
+      <title>Firefox: Product Direction, User Control, and What Still Matters</title>
+      <link>http://localhost:1313/posts/mozilla-firefox/</link>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/mozilla-firefox/</guid>
+      <description>Firefox occupies an unusual position in the modern browser ecosystem. It is one of the few major browsers built around an independent engine rather than Chromium, making it important for browser competition and the long-term diversity of the web. On Linux, it is also a capable daily-use browser with strong platform integration and extensive customization options.&#xA;However, Firefox&amp;rsquo;s technical strengths do not make every decision made by Mozilla equally convincing. Over time, the browser has gained additional interface elements, sponsored content, AI-powered features, and other services that raise questions about its direction.</description>
+    </item>
+  </channel>
+</rss>

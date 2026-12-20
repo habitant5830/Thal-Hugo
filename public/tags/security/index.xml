@@ -1,3 +1,19 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>SECURITY on Thal</title><link>https://thal-bm3.pages.dev/tags/security/</link><description>Recent content in SECURITY on Thal</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://thal-bm3.pages.dev/tags/security/index.xml" rel="self" type="application/rss+xml"/><item><title>Encryption on the Modern Web: How It Works and What It Protects</title><link>https://thal-bm3.pages.dev/posts/encryption/</link><pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate><guid>https://thal-bm3.pages.dev/posts/encryption/</guid><description>Encryption is part of ordinary internet communication. Websites use it to protect connections, messaging applications use it to secure conversations, and operating systems use it to protect stored data. Despite its widespread use, encryption is often confused with anonymity, privacy, and general cybersecurity.
-These concepts overlap, but they solve different problems. Understanding what encryption actually protects—and what it leaves exposed—is essential to understanding security on the modern web.
-What Is Encryption?</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>SECURITY on Thal</title>
+    <link>http://localhost:1313/tags/security/</link>
+    <description>Recent content in SECURITY on Thal</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/security/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Encryption on the Modern Web: How It Works and What It Protects</title>
+      <link>http://localhost:1313/posts/encryption/</link>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/encryption/</guid>
+      <description>Encryption is part of ordinary internet communication. Websites use it to protect connections, messaging applications use it to secure conversations, and operating systems use it to protect stored data. Despite its widespread use, encryption is often confused with anonymity, privacy, and general cybersecurity.&#xA;These concepts overlap, but they solve different problems. Understanding what encryption actually protects—and what it leaves exposed—is essential to understanding security on the modern web.&#xA;What Is Encryption?</description>
+    </item>
+  </channel>
+</rss>

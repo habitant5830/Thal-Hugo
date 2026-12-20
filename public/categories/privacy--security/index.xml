@@ -1,13 +1,68 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Privacy &amp; Security on Thal</title><link>https://thal-bm3.pages.dev/categories/privacy--security/</link><description>Recent content in Privacy &amp; Security on Thal</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://thal-bm3.pages.dev/categories/privacy--security/index.xml" rel="self" type="application/rss+xml"/><item><title>Online Tracking Explained</title><link>https://thal-bm3.pages.dev/posts/online-tracking/</link><pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate><guid>https://thal-bm3.pages.dev/posts/online-tracking/</guid><description>Online tracking is no longer limited to cookies. Websites and embedded services can use browser storage, tracking redirects, URL parameters, network information, and browser characteristics to recognise returning visitors and connect activity across different websites.
-These methods do not all work in the same way. Some store identifiers on the device, others rely on information exposed during browsing, and some depend on third-party services embedded in websites.
-Browser privacy protections have made several traditional tracking techniques less effective.</description></item><item><title>Location Data: Surveillance, Profiling, and Privacy</title><link>https://thal-bm3.pages.dev/posts/location-data/</link><pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate><guid>https://thal-bm3.pages.dev/posts/location-data/</guid><description>A location record can reveal much more than the place where a person was standing. When collected over time and combined with other information, it can expose daily routines, workplaces, relationships, interests, and visits to sensitive locations.
-Mobile applications, advertising companies, data brokers, and government agencies can all have reasons to obtain location information. Some collection is necessary for legitimate services. Other practices raise serious questions about consent, surveillance, and individual privacy.</description></item><item><title>Meta Products and Privacy</title><link>https://thal-bm3.pages.dev/posts/meta/</link><pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate><guid>https://thal-bm3.pages.dev/posts/meta/</guid><description>Facebook, Instagram, WhatsApp, and Threads are part of the daily communication infrastructure used by billions of people. They provide messaging, entertainment, social interaction, and access to information. Their convenience, however, exists alongside a business model built around collecting information, personalising services, and selling advertising.
-Meta operates several platforms that collect different categories of information through user activity, device interactions, and relationships with external websites and services. The resulting data can be used to understand interests, predict behaviour, personalise feeds, and deliver targeted advertisements.</description></item><item><title>How Mobile Phones Reveal Your Location</title><link>https://thal-bm3.pages.dev/posts/location-tracking/</link><pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate><guid>https://thal-bm3.pages.dev/posts/location-tracking/</guid><description>Disabling GPS, using a VPN, or installing privacy-focused applications can reduce certain forms of tracking. However, none of these measures prevents every system from determining or estimating a phone&amp;rsquo;s physical location.
-A smartphone communicates with cellular towers, Wi-Fi access points, Bluetooth devices, and location services. These interactions can expose information about its whereabouts, sometimes without requiring a third-party application to access GPS.
-Understanding these mechanisms is essential to understanding mobile location privacy.</description></item><item><title>Firefox Add-ons: Privacy and Customization</title><link>https://thal-bm3.pages.dev/posts/firefox-addons/</link><pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate><guid>https://thal-bm3.pages.dev/posts/firefox-addons/</guid><description>Firefox provides a flexible browsing environment with support for extensions, custom settings, and user-controlled privacy features. Its default configuration is sufficient for ordinary browsing, but extensions can provide additional control over content, functionality, and accessibility.
-The following selection covers content blocking, website customization, accessibility, and browser utilities. These extensions serve different purposes; installing all of them is neither necessary nor recommended.
-Content Blocking uBlock Origin uBlock Origin is a free and open-source content blocker that filters network requests and cosmetic page elements.</description></item><item><title>Browser Fingerprinting: How Websites Recognise Your Browser</title><link>https://thal-bm3.pages.dev/posts/browser-fingerprinting/</link><pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate><guid>https://thal-bm3.pages.dev/posts/browser-fingerprinting/</guid><description>Websites do not need cookies or account logins to distinguish one browser from another. A combination of browser settings, device characteristics, and rendering behaviour can create a recognisable pattern known as a browser fingerprint.
-Fingerprinting is used for purposes such as fraud prevention, security, analytics, and advertising. However, it can also enable persistent tracking without relying on conventional identifiers such as cookies. Understanding what information browsers expose—and how that information can be combined—is essential to understanding this privacy risk.</description></item><item><title>Encryption on the Modern Web: How It Works and What It Protects</title><link>https://thal-bm3.pages.dev/posts/encryption/</link><pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate><guid>https://thal-bm3.pages.dev/posts/encryption/</guid><description>Encryption is part of ordinary internet communication. Websites use it to protect connections, messaging applications use it to secure conversations, and operating systems use it to protect stored data. Despite its widespread use, encryption is often confused with anonymity, privacy, and general cybersecurity.
-These concepts overlap, but they solve different problems. Understanding what encryption actually protects—and what it leaves exposed—is essential to understanding security on the modern web.
-What Is Encryption?</description></item><item><title>VPNs: Network Privacy and Anonymity</title><link>https://thal-bm3.pages.dev/posts/vpn/</link><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate><guid>https://thal-bm3.pages.dev/posts/vpn/</guid><description>A significant amount of information about your internet activity is visible to the networks and services your traffic passes through. Your internet service provider can observe connection metadata, websites can identify visitors through IP addresses and browser characteristics, and applications may collect information about your device and behaviour.
-A Virtual Private Network (VPN) addresses one specific part of this problem: network-level privacy. It encrypts traffic between your device and a VPN server, preventing your local network and internet service provider from directly inspecting most of the traffic contents.</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Privacy &amp; Security on Thal</title>
+    <link>http://localhost:1313/categories/privacy--security/</link>
+    <description>Recent content in Privacy &amp; Security on Thal</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/categories/privacy--security/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Online Tracking Explained</title>
+      <link>http://localhost:1313/posts/online-tracking/</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/online-tracking/</guid>
+      <description>Online tracking is no longer limited to cookies. Websites and embedded services can use browser storage, tracking redirects, URL parameters, network information, and browser characteristics to recognise returning visitors and connect activity across different websites.&#xA;These methods do not all work in the same way. Some store identifiers on the device, others rely on information exposed during browsing, and some depend on third-party services embedded in websites.&#xA;Browser privacy protections have made several traditional tracking techniques less effective.</description>
+    </item>
+    <item>
+      <title>Location Data: Surveillance, Profiling, and Privacy</title>
+      <link>http://localhost:1313/posts/location-data/</link>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/location-data/</guid>
+      <description>A location record can reveal much more than the place where a person was standing. When collected over time and combined with other information, it can expose daily routines, workplaces, relationships, interests, and visits to sensitive locations.&#xA;Mobile applications, advertising companies, data brokers, and government agencies can all have reasons to obtain location information. Some collection is necessary for legitimate services. Other practices raise serious questions about consent, surveillance, and individual privacy.</description>
+    </item>
+    <item>
+      <title>Meta Products and Privacy</title>
+      <link>http://localhost:1313/posts/meta/</link>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/meta/</guid>
+      <description>Facebook, Instagram, WhatsApp, and Threads are part of the daily communication infrastructure used by billions of people. They provide messaging, entertainment, social interaction, and access to information. Their convenience, however, exists alongside a business model built around collecting information, personalising services, and selling advertising.&#xA;Meta operates several platforms that collect different categories of information through user activity, device interactions, and relationships with external websites and services. The resulting data can be used to understand interests, predict behaviour, personalise feeds, and deliver targeted advertisements.</description>
+    </item>
+    <item>
+      <title>How Mobile Phones Reveal Your Location</title>
+      <link>http://localhost:1313/posts/location-tracking/</link>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/location-tracking/</guid>
+      <description>Disabling GPS, using a VPN, or installing privacy-focused applications can reduce certain forms of tracking. However, none of these measures prevents every system from determining or estimating a phone&amp;rsquo;s physical location.&#xA;A smartphone communicates with cellular towers, Wi-Fi access points, Bluetooth devices, and location services. These interactions can expose information about its whereabouts, sometimes without requiring a third-party application to access GPS.&#xA;Understanding these mechanisms is essential to understanding mobile location privacy.</description>
+    </item>
+    <item>
+      <title>Firefox Add-ons: Privacy and Customization</title>
+      <link>http://localhost:1313/posts/firefox-addons/</link>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/firefox-addons/</guid>
+      <description>Firefox provides a flexible browsing environment with support for extensions, custom settings, and user-controlled privacy features. Its default configuration is sufficient for ordinary browsing, but extensions can provide additional control over content, functionality, and accessibility.&#xA;The following selection covers content blocking, website customization, accessibility, and browser utilities. These extensions serve different purposes; installing all of them is neither necessary nor recommended.&#xA;Content Blocking uBlock Origin uBlock Origin is a free and open-source content blocker that filters network requests and cosmetic page elements.</description>
+    </item>
+    <item>
+      <title>Browser Fingerprinting: How Websites Recognise Your Browser</title>
+      <link>http://localhost:1313/posts/browser-fingerprinting/</link>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/browser-fingerprinting/</guid>
+      <description>Websites do not need cookies or account logins to distinguish one browser from another. A combination of browser settings, device characteristics, and rendering behaviour can create a recognisable pattern known as a browser fingerprint.&#xA;Fingerprinting is used for purposes such as fraud prevention, security, analytics, and advertising. However, it can also enable persistent tracking without relying on conventional identifiers such as cookies. Understanding what information browsers expose—and how that information can be combined—is essential to understanding this privacy risk.</description>
+    </item>
+    <item>
+      <title>Encryption on the Modern Web: How It Works and What It Protects</title>
+      <link>http://localhost:1313/posts/encryption/</link>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/encryption/</guid>
+      <description>Encryption is part of ordinary internet communication. Websites use it to protect connections, messaging applications use it to secure conversations, and operating systems use it to protect stored data. Despite its widespread use, encryption is often confused with anonymity, privacy, and general cybersecurity.&#xA;These concepts overlap, but they solve different problems. Understanding what encryption actually protects—and what it leaves exposed—is essential to understanding security on the modern web.&#xA;What Is Encryption?</description>
+    </item>
+    <item>
+      <title>VPNs: Network Privacy and Anonymity</title>
+      <link>http://localhost:1313/posts/vpn/</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/vpn/</guid>
+      <description>A significant amount of information about your internet activity is visible to the networks and services your traffic passes through. Your internet service provider can observe connection metadata, websites can identify visitors through IP addresses and browser characteristics, and applications may collect information about your device and behaviour.&#xA;A Virtual Private Network (VPN) addresses one specific part of this problem: network-level privacy. It encrypts traffic between your device and a VPN server, preventing your local network and internet service provider from directly inspecting most of the traffic contents.</description>
+    </item>
+  </channel>
+</rss>

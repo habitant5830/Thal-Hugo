@@ -1,5 +1,33 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>PHILOSOPHY on Thal</title><link>https://thal-bm3.pages.dev/tags/philosophy/</link><description>Recent content in PHILOSOPHY on Thal</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Sun, 13 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://thal-bm3.pages.dev/tags/philosophy/index.xml" rel="self" type="application/rss+xml"/><item><title>The Commercialisation of Philosophy: When Wisdom Becomes a Product</title><link>https://thal-bm3.pages.dev/posts/commercialisation-philosophy/</link><pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate><guid>https://thal-bm3.pages.dev/posts/commercialisation-philosophy/</guid><description>Philosophy has traditionally been concerned with examining existence, questioning established beliefs, understanding human behaviour, and confronting uncomfortable aspects of reality. It does not necessarily promise happiness, success, confidence, or a better version of oneself. Sometimes, philosophical inquiry does the opposite: it unsettles assumptions, exposes contradictions, and leaves questions unanswered. Yet philosophy has increasingly become part of the online self-improvement industry, where the ideas of influential thinkers are packaged into motivational videos, simplified narratives, and commercially attractive lessons.</description></item><item><title>The Life Nobody Asked Me Whether I Wanted</title><link>https://thal-bm3.pages.dev/posts/disturbing-life/</link><pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate><guid>https://thal-bm3.pages.dev/posts/disturbing-life/</guid><description>The Life Nobody Asked Me Whether I Wanted There is a particular journey that society seems to have prepared for everyone. Study, find employment, earn money, settle down, marry, build a family, accumulate responsibilities and eventually grow old. It is presented as the natural progression of life, almost as though questioning the destination is itself a failure.
-But who decided that this was the journey everyone should take?
-I have never understood why participation in this arrangement is treated as an obligation rather than a choice.</description></item><item><title>Nihilism and Modern Society</title><link>https://thal-bm3.pages.dev/posts/nihilism/</link><pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate><guid>https://thal-bm3.pages.dev/posts/nihilism/</guid><description>Life does not come with an instruction manual. There is no universally agreed purpose, no guaranteed destination, and no explanation for why any individual is brought into existence.
-Yet society provides a sequence of expectations: study, work, earn, consume, reproduce, maintain relationships, accumulate possessions, and eventually die.
-People are encouraged to follow this sequence as though it were a natural law. Questioning it can make a person appear ungrateful, irresponsible, or disconnected from reality.</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>PHILOSOPHY on Thal</title>
+    <link>http://localhost:1313/tags/philosophy/</link>
+    <description>Recent content in PHILOSOPHY on Thal</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 13 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/philosophy/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Commercialisation of Philosophy: When Wisdom Becomes a Product</title>
+      <link>http://localhost:1313/posts/commercialisation-philosophy/</link>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/commercialisation-philosophy/</guid>
+      <description>Philosophy has traditionally been concerned with examining existence, questioning established beliefs, understanding human behaviour, and confronting uncomfortable aspects of reality. It does not necessarily promise happiness, success, confidence, or a better version of oneself. Sometimes, philosophical inquiry does the opposite: it unsettles assumptions, exposes contradictions, and leaves questions unanswered. Yet philosophy has increasingly become part of the online self-improvement industry, where the ideas of influential thinkers are packaged into motivational videos, simplified narratives, and commercially attractive lessons.</description>
+    </item>
+    <item>
+      <title>The Life Nobody Asked Me Whether I Wanted</title>
+      <link>http://localhost:1313/posts/disturbing-life/</link>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/disturbing-life/</guid>
+      <description>The Life Nobody Asked Me Whether I Wanted There is a particular journey that society seems to have prepared for everyone. Study, find employment, earn money, settle down, marry, build a family, accumulate responsibilities and eventually grow old. It is presented as the natural progression of life, almost as though questioning the destination is itself a failure.&#xA;But who decided that this was the journey everyone should take?&#xA;I have never understood why participation in this arrangement is treated as an obligation rather than a choice.</description>
+    </item>
+    <item>
+      <title>Nihilism and Modern Society</title>
+      <link>http://localhost:1313/posts/nihilism/</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/nihilism/</guid>
+      <description>Life does not come with an instruction manual. There is no universally agreed purpose, no guaranteed destination, and no explanation for why any individual is brought into existence.&#xA;Yet society provides a sequence of expectations: study, work, earn, consume, reproduce, maintain relationships, accumulate possessions, and eventually die.&#xA;People are encouraged to follow this sequence as though it were a natural law. Questioning it can make a person appear ungrateful, irresponsible, or disconnected from reality.</description>
+    </item>
+  </channel>
+</rss>

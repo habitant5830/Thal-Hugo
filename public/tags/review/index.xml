@@ -1,4 +1,33 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>REVIEW on Thal</title><link>https://thal-bm3.pages.dev/tags/review/</link><description>Recent content in REVIEW on Thal</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://thal-bm3.pages.dev/tags/review/index.xml" rel="self" type="application/rss+xml"/><item><title>Vivaldi on Linux: Customization, Privacy, and Extension Limitations</title><link>https://thal-bm3.pages.dev/posts/vivaldi-browser/</link><pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate><guid>https://thal-bm3.pages.dev/posts/vivaldi-browser/</guid><description>Vivaldi is a Chromium-based browser known for its extensive customization options, built-in productivity tools, and configurable interface. Unlike browsers that prioritise a minimal experience, Vivaldi offers a large number of controls directly within the browser.
-I tested Vivaldi on Linux to evaluate its installation, customization, synchronization, built-in content blocking, and compatibility with browser extensions. The experience revealed several strengths, along with limitations that matter to users who depend on a particular privacy and extension setup.</description></item><item><title>Firefox: Product Direction, User Control, and What Still Matters</title><link>https://thal-bm3.pages.dev/posts/mozilla-firefox/</link><pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate><guid>https://thal-bm3.pages.dev/posts/mozilla-firefox/</guid><description>Firefox occupies an unusual position in the modern browser ecosystem. It is one of the few major browsers built around an independent engine rather than Chromium, making it important for browser competition and the long-term diversity of the web. On Linux, it is also a capable daily-use browser with strong platform integration and extensive customization options.
-However, Firefox&amp;rsquo;s technical strengths do not make every decision made by Mozilla equally convincing. Over time, the browser has gained additional interface elements, sponsored content, AI-powered features, and other services that raise questions about its direction.</description></item><item><title>openSUSE: A Practical Guide</title><link>https://thal-bm3.pages.dev/posts/opensuse/</link><pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate><guid>https://thal-bm3.pages.dev/posts/opensuse/</guid><description>openSUSE is a Linux distribution family with two main editions: Leap (fixed release, tracks SUSE Linux Enterprise) and Tumbleweed (rolling release, gated by openQA automated testing). Both use RPM packages, the zypper package manager, and Btrfs with Snapper snapshots by default.
-Trait Leap 16 Tumbleweed Release model Fixed, annual minor releases Rolling snapshots Kernel 6.12 LTS 7.2 (current) Update command zypper update zypper dup Support window 24 months per minor release Continuous while updating CPU baseline x86-64-v2 (SSE4.</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>REVIEW on Thal</title>
+    <link>http://localhost:1313/tags/review/</link>
+    <description>Recent content in REVIEW on Thal</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/review/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Vivaldi on Linux: Customization, Privacy, and Extension Limitations</title>
+      <link>http://localhost:1313/posts/vivaldi-browser/</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/vivaldi-browser/</guid>
+      <description>Vivaldi is a Chromium-based browser known for its extensive customization options, built-in productivity tools, and configurable interface. Unlike browsers that prioritise a minimal experience, Vivaldi offers a large number of controls directly within the browser.&#xA;I tested Vivaldi on Linux to evaluate its installation, customization, synchronization, built-in content blocking, and compatibility with browser extensions. The experience revealed several strengths, along with limitations that matter to users who depend on a particular privacy and extension setup.</description>
+    </item>
+    <item>
+      <title>Firefox: Product Direction, User Control, and What Still Matters</title>
+      <link>http://localhost:1313/posts/mozilla-firefox/</link>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/mozilla-firefox/</guid>
+      <description>Firefox occupies an unusual position in the modern browser ecosystem. It is one of the few major browsers built around an independent engine rather than Chromium, making it important for browser competition and the long-term diversity of the web. On Linux, it is also a capable daily-use browser with strong platform integration and extensive customization options.&#xA;However, Firefox&amp;rsquo;s technical strengths do not make every decision made by Mozilla equally convincing. Over time, the browser has gained additional interface elements, sponsored content, AI-powered features, and other services that raise questions about its direction.</description>
+    </item>
+    <item>
+      <title>openSUSE: A Practical Guide</title>
+      <link>http://localhost:1313/posts/opensuse/</link>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/opensuse/</guid>
+      <description>openSUSE is a Linux distribution family with two main editions: Leap (fixed release, tracks SUSE Linux Enterprise) and Tumbleweed (rolling release, gated by openQA automated testing). Both use RPM packages, the zypper package manager, and Btrfs with Snapper snapshots by default.&#xA;Trait Leap 16 Tumbleweed Release model Fixed, annual minor releases Rolling snapshots Kernel 6.12 LTS 7.2 (current) Update command zypper update zypper dup Support window 24 months per minor release Continuous while updating CPU baseline x86-64-v2 (SSE4.</description>
+    </item>
+  </channel>
+</rss>
